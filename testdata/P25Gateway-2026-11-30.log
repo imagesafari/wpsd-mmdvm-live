@@ -1,0 +1,62 @@
+I: 2026-11-30 05:11:06.444 Opening Rpt network connection
+I: 2026-11-30 05:11:06.445 Opening UDP port on 42020
+I: 2026-11-30 05:11:06.445 Opening P25 network connection
+I: 2026-11-30 05:11:06.445 Opening UDP port on 42010
+I: 2026-11-30 05:11:06.445 Opening UDP port on 42010
+I: 2026-11-30 05:11:06.446 Opening UDP port on 6074
+I: 2026-11-30 05:11:06.455 Loaded 491 P25 reflectors
+I: 2026-11-30 05:11:06.455 Loaded P25 parrot (TG10)
+I: 2026-11-30 05:11:06.455 Loaded P252DMR (TG20)
+I: 2026-11-30 05:11:07.914 Loaded 318539 Ids to the callsign lookup table
+I: 2026-11-30 05:11:07.921 Loaded the audio and index file for en_GB
+M: 2026-11-30 05:11:07.921 Starting P25Gateway-20260911_WPSD
+I: 2026-11-30 05:17:29.445 Closing Rpt network connection
+I: 2026-11-30 05:17:29.445 Closing P25 network connection
+I: 2026-11-30 05:17:29.554 P25Gateway-20260911_WPSD exited on receipt of SIGTERM
+I: 2026-11-30 05:17:38.181 Opening Rpt network connection
+I: 2026-11-30 05:17:38.182 Opening UDP port on 42020
+I: 2026-11-30 05:17:38.182 Opening P25 network connection
+I: 2026-11-30 05:17:38.182 Opening UDP port on 42010
+I: 2026-11-30 05:17:38.182 Opening UDP port on 42010
+I: 2026-11-30 05:17:38.184 Opening UDP port on 6074
+I: 2026-11-30 05:17:38.257 Loaded 495 P25 reflectors
+I: 2026-11-30 05:17:38.258 Loaded P25 parrot (TG10)
+I: 2026-11-30 05:17:38.258 Loaded P252DMR (TG20)
+I: 2026-11-30 05:17:39.591 Loaded 318611 Ids to the callsign lookup table
+I: 2026-11-30 05:17:39.596 Loaded the audio and index file for en_GB
+M: 2026-11-30 05:17:39.596 Starting P25Gateway-20260911_WPSD
+M: 2026-11-30 05:17:39.597 Statically linked to reflector 10400
+M: 2026-11-30 05:18:52.039 Switched to reflector 10400 due to RF activity
+I: 2026-11-30 05:19:52.844 Closing Rpt network connection
+I: 2026-11-30 05:19:52.844 Closing P25 network connection
+I: 2026-11-30 05:19:52.954 P25Gateway-20260911_WPSD exited on receipt of SIGTERM
+I: 2026-11-30 05:20:56.107 Opening Rpt network connection
+I: 2026-11-30 05:20:56.108 Opening UDP port on 42020
+I: 2026-11-30 05:20:56.108 Opening P25 network connection
+I: 2026-11-30 05:20:56.108 Opening UDP port on 42010
+I: 2026-11-30 05:20:56.108 Opening UDP port on 42010
+I: 2026-11-30 05:20:56.108 Opening UDP port on 6074
+I: 2026-11-30 05:20:56.183 Loaded 495 P25 reflectors
+I: 2026-11-30 05:20:56.183 Loaded P25 parrot (TG10)
+I: 2026-11-30 05:20:56.183 Loaded P252DMR (TG20)
+I: 2026-11-30 05:20:57.639 Loaded 318611 Ids to the callsign lookup table
+I: 2026-11-30 05:20:57.640 Loaded the audio and index file for en_GB
+M: 2026-11-30 05:20:57.640 Starting P25Gateway-20260911_WPSD
+M: 2026-11-30 05:20:57.641 Statically linked to reflector 10400
+M: 2026-11-30 05:51:19.260 Switched to reflector 10400 due to RF activity
+I: 2026-11-30 07:29:21.054 Closing Rpt network connection
+I: 2026-11-30 07:29:21.054 Closing P25 network connection
+I: 2026-11-30 07:29:21.173 P25Gateway-20260911_WPSD exited on receipt of SIGTERM
+I: 2026-11-30 07:31:09.924 Opening Rpt network connection
+I: 2026-11-30 07:31:09.924 Opening UDP port on 42020
+I: 2026-11-30 07:31:09.924 Opening P25 network connection
+I: 2026-11-30 07:31:09.924 Opening UDP port on 42010
+I: 2026-11-30 07:31:09.924 Opening UDP port on 42010
+I: 2026-11-30 07:31:09.928 Opening UDP port on 6074
+I: 2026-11-30 07:31:10.129 Loaded 495 P25 reflectors
+I: 2026-11-30 07:31:10.129 Loaded P25 parrot (TG10)
+I: 2026-11-30 07:31:10.129 Loaded P252DMR (TG20)
+I: 2026-11-30 07:31:11.819 Loaded 318611 Ids to the callsign lookup table
+I: 2026-11-30 07:31:11.826 Loaded the audio and index file for en_GB
+M: 2026-11-30 07:31:11.826 Starting P25Gateway-20260911_WPSD
+M: 2026-11-30 07:31:11.827 Statically linked to reflector 10400

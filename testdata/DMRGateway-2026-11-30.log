@@ -1,0 +1,296 @@
+I: 2026-11-30 05:11:20.048 This software is for use on amateur radio networks only,
+I: 2026-11-30 05:11:20.049 it is to be used for educational purposes only. Its use on
+I: 2026-11-30 05:11:20.049 commercial networks is strictly prohibited.
+I: 2026-11-30 05:11:20.049 Copyright(C) 2017-2024 by Jonathan Naylor, G4KLX and others
+M: 2026-11-30 05:11:20.049 DMRGateway-20260911_WPSD is starting
+M: 2026-11-30 05:11:20.049 Built 16:06:56 Sep 11 2026 (GitID #57e5498)
+I: 2026-11-30 05:11:20.049 MMDVM Network Parameters
+I: 2026-11-30 05:11:20.049     Rpt Address: 127.0.0.1
+I: 2026-11-30 05:11:20.049     Rpt Port: 62032
+I: 2026-11-30 05:11:20.049     Local Address: 127.0.0.1
+I: 2026-11-30 05:11:20.049     Local Port: 62031
+M: 2026-11-30 05:11:20.049 MMDVM Network, Opening
+I: 2026-11-30 05:11:20.049 Opening UDP port on 62031
+M: 2026-11-30 05:11:20.049 Waiting for MMDVM to connect.....
+M: 2026-11-30 05:11:36.551 MMDVM has connected
+I: 2026-11-30 05:11:36.551 Rule trace: no
+I: 2026-11-30 05:11:36.558 Loaded 914 XLX reflectors
+I: 2026-11-30 05:11:36.558 XLX Network Parameters
+I: 2026-11-30 05:11:36.558     Id: 1234567
+I: 2026-11-30 05:11:36.558     Hosts file: /usr/local/etc/XLXHosts.txt
+I: 2026-11-30 05:11:36.558     Reload time: 60 minutes
+I: 2026-11-30 05:11:36.558     Local: random
+I: 2026-11-30 05:11:36.558     Port: 62030
+I: 2026-11-30 05:11:36.558     Slot: 2
+I: 2026-11-30 05:11:36.558     TG: 6
+I: 2026-11-30 05:11:36.558     Base: 64000
+I: 2026-11-30 05:11:36.558     Startup: XLX950
+I: 2026-11-30 05:11:36.558     Relink: 60 minutes
+I: 2026-11-30 05:11:36.558     User Control: enabled
+I: 2026-11-30 05:11:36.558     Module: E
+I: 2026-11-30 05:11:36.558 XLX: configuration message: N0CALL 438800000438800000Anytown, AA00 USA https://example.invalid WPSD MMDVM_MMDVM_HS_Hat
+M: 2026-11-30 05:11:36.558 XLX, Opening DMR Network
+M: 2026-11-30 05:11:36.558 XLX, Connecting to XLX950
+I: 2026-11-30 05:11:36.559 Voice Parameters
+I: 2026-11-30 05:11:36.559     Enabled: yes
+I: 2026-11-30 05:11:36.559     Language: en_US
+I: 2026-11-30 05:11:36.559     Directory: /usr/local/etc/DMR_Audio
+I: 2026-11-30 05:11:36.563 Remote Control Parameters
+I: 2026-11-30 05:11:36.563     Address: 127.0.0.1
+I: 2026-11-30 05:11:36.563     Port: 7643
+I: 2026-11-30 05:11:36.563 Opening UDP port on 7643
+I: 2026-11-30 05:11:36.563 DMR Network 1 Parameters
+I: 2026-11-30 05:11:36.563     Name: BM_3102_United_States
+I: 2026-11-30 05:11:36.563     Id: 123456704
+I: 2026-11-30 05:11:36.563     Address: 3102.master.brandmeister.network
+I: 2026-11-30 05:11:36.563     Port: 62031
+I: 2026-11-30 05:11:36.563     Local: random
+I: 2026-11-30 05:11:36.563     Location Data: yes
+I: 2026-11-30 05:11:36.578 BM_3102_United_States: configuration message: N0CALL 438800000438800000Anytown, AA00 USA https://example.invalid WPSD MMDVM_MMDVM_HS_Hat
+M: 2026-11-30 05:11:36.578 BM_3102_United_States, Opening DMR Network
+I: 2026-11-30 05:11:36.578     Rewrite RF: 2:TG9 -> 2:TG9
+I: 2026-11-30 05:11:36.578     Rewrite Net: 2:TG9 -> 2:TG9
+I: 2026-11-30 05:11:36.578     Rewrite RF: 2:94000-95000 -> 2:4000-5000
+I: 2026-11-30 05:11:36.578     Rewrite RF: 2:TG9990 -> 2:9990
+I: 2026-11-30 05:11:36.578     Rewrite Net: 2:4000-5000 -> 2:TG9
+I: 2026-11-30 05:11:36.578     Pass All TG: 1
+I: 2026-11-30 05:11:36.578     Pass All TG: 2
+I: 2026-11-30 05:11:36.578     Pass All PC: 1
+I: 2026-11-30 05:11:36.578     Pass All PC: 2
+I: 2026-11-30 05:11:36.579 Opening UDP port on 3769
+M: 2026-11-30 05:11:36.579 DMRGateway-20260911_WPSD is running
+D: 2026-11-30 05:11:46.648 XLX, Sending authorisation
+D: 2026-11-30 05:11:46.668 BM_3102_United_States, Sending authorisation
+D: 2026-11-30 05:11:46.679 XLX, Sending configuration
+D: 2026-11-30 05:11:46.720 BM_3102_United_States, Sending configuration
+M: 2026-11-30 05:11:46.741 XLX, Logged into the master successfully
+M: 2026-11-30 05:11:46.741 XLX, Linking to reflector XLX950 E
+M: 2026-11-30 05:11:46.813 BM_3102_United_States, Logged into the master successfully
+M: 2026-11-30 05:17:32.521 MMDVM Network, Closing
+M: 2026-11-30 05:17:32.521 BM_3102_United_States, Closing DMR Network
+M: 2026-11-30 05:17:32.521 XLX, Closing DMR Network
+I: 2026-11-30 05:17:32.522 DMRGateway-20260911_WPSD exited on receipt of SIGTERM
+I: 2026-11-30 05:17:50.709 This software is for use on amateur radio networks only,
+I: 2026-11-30 05:17:50.709 it is to be used for educational purposes only. Its use on
+I: 2026-11-30 05:17:50.709 commercial networks is strictly prohibited.
+I: 2026-11-30 05:17:50.709 Copyright(C) 2017-2024 by Jonathan Naylor, G4KLX and others
+M: 2026-11-30 05:17:50.709 DMRGateway-20260911_WPSD is starting
+M: 2026-11-30 05:17:50.709 Built 16:06:56 Sep 11 2026 (GitID #57e5498)
+I: 2026-11-30 05:17:50.709 MMDVM Network Parameters
+I: 2026-11-30 05:17:50.709     Rpt Address: 127.0.0.1
+I: 2026-11-30 05:17:50.709     Rpt Port: 62032
+I: 2026-11-30 05:17:50.710     Local Address: 127.0.0.1
+I: 2026-11-30 05:17:50.710     Local Port: 62031
+M: 2026-11-30 05:17:50.710 MMDVM Network, Opening
+I: 2026-11-30 05:17:50.710 Opening UDP port on 62031
+M: 2026-11-30 05:17:50.710 Waiting for MMDVM to connect.....
+M: 2026-11-30 05:18:06.903 MMDVM has connected
+I: 2026-11-30 05:18:06.903 Rule trace: no
+I: 2026-11-30 05:18:06.910 Loaded 913 XLX reflectors
+I: 2026-11-30 05:18:06.910 XLX Network Parameters
+I: 2026-11-30 05:18:06.910     Id: 1234567
+I: 2026-11-30 05:18:06.910     Hosts file: /usr/local/etc/XLXHosts.txt
+I: 2026-11-30 05:18:06.910     Reload time: 60 minutes
+I: 2026-11-30 05:18:06.910     Local: random
+I: 2026-11-30 05:18:06.910     Port: 62030
+I: 2026-11-30 05:18:06.910     Slot: 2
+I: 2026-11-30 05:18:06.910     TG: 6
+I: 2026-11-30 05:18:06.910     Base: 64000
+I: 2026-11-30 05:18:06.910     Startup: XLX950
+I: 2026-11-30 05:18:06.910     Relink: 60 minutes
+I: 2026-11-30 05:18:06.910     User Control: enabled
+I: 2026-11-30 05:18:06.910     Module: E
+I: 2026-11-30 05:18:06.910 XLX: configuration message: N0CALL 438800000438800000Anytown, AA00 USA https://example.invalid WPSD MMDVM_MMDVM_HS_Hat
+M: 2026-11-30 05:18:06.910 XLX, Opening DMR Network
+M: 2026-11-30 05:18:06.910 XLX, Connecting to XLX950
+I: 2026-11-30 05:18:06.910 Voice Parameters
+I: 2026-11-30 05:18:06.911     Enabled: yes
+I: 2026-11-30 05:18:06.911     Language: en_US
+I: 2026-11-30 05:18:06.911     Directory: /usr/local/etc/DMR_Audio
+I: 2026-11-30 05:18:06.915 Remote Control Parameters
+I: 2026-11-30 05:18:06.915     Address: 127.0.0.1
+I: 2026-11-30 05:18:06.916     Port: 7643
+I: 2026-11-30 05:18:06.916 Opening UDP port on 7643
+I: 2026-11-30 05:18:06.916 DMR Network 1 Parameters
+I: 2026-11-30 05:18:06.916     Name: BM_3102_United_States
+I: 2026-11-30 05:18:06.916     Id: 123456704
+I: 2026-11-30 05:18:06.916     Address: 3102.master.brandmeister.network
+I: 2026-11-30 05:18:06.916     Port: 62031
+I: 2026-11-30 05:18:06.916     Local: random
+I: 2026-11-30 05:18:06.916     Location Data: yes
+I: 2026-11-30 05:18:07.032 BM_3102_United_States: configuration message: N0CALL 438800000438800000Anytown, AA00 USA https://example.invalid WPSD MMDVM_MMDVM_HS_Hat
+M: 2026-11-30 05:18:07.032 BM_3102_United_States, Opening DMR Network
+I: 2026-11-30 05:18:07.032     Rewrite RF: 2:TG9 -> 2:TG9
+I: 2026-11-30 05:18:07.032     Rewrite Net: 2:TG9 -> 2:TG9
+I: 2026-11-30 05:18:07.032     Rewrite RF: 2:94000-95000 -> 2:4000-5000
+I: 2026-11-30 05:18:07.032     Rewrite RF: 2:TG9990 -> 2:9990
+I: 2026-11-30 05:18:07.032     Rewrite Net: 2:4000-5000 -> 2:TG9
+I: 2026-11-30 05:18:07.032     Pass All TG: 1
+I: 2026-11-30 05:18:07.032     Pass All TG: 2
+I: 2026-11-30 05:18:07.032     Pass All PC: 1
+I: 2026-11-30 05:18:07.032     Pass All PC: 2
+I: 2026-11-30 05:18:07.033 Opening UDP port on 3769
+M: 2026-11-30 05:18:07.033 DMRGateway-20260911_WPSD is running
+D: 2026-11-30 05:18:17.078 XLX, Sending authorisation
+D: 2026-11-30 05:18:17.099 BM_3102_United_States, Sending authorisation
+D: 2026-11-30 05:18:17.120 XLX, Sending configuration
+D: 2026-11-30 05:18:17.171 BM_3102_United_States, Sending configuration
+M: 2026-11-30 05:18:17.202 XLX, Logged into the master successfully
+M: 2026-11-30 05:18:17.203 XLX, Linking to reflector XLX950 E
+M: 2026-11-30 05:18:17.245 BM_3102_United_States, Logged into the master successfully
+M: 2026-11-30 05:19:56.199 MMDVM Network, Closing
+M: 2026-11-30 05:19:56.199 BM_3102_United_States, Closing DMR Network
+M: 2026-11-30 05:19:56.199 XLX, Closing DMR Network
+I: 2026-11-30 05:19:56.200 DMRGateway-20260911_WPSD exited on receipt of SIGTERM
+I: 2026-11-30 05:21:04.176 This software is for use on amateur radio networks only,
+I: 2026-11-30 05:21:04.176 it is to be used for educational purposes only. Its use on
+I: 2026-11-30 05:21:04.176 commercial networks is strictly prohibited.
+I: 2026-11-30 05:21:04.176 Copyright(C) 2017-2024 by Jonathan Naylor, G4KLX and others
+M: 2026-11-30 05:21:04.176 DMRGateway-20260911_WPSD is starting
+M: 2026-11-30 05:21:04.176 Built 16:06:56 Sep 11 2026 (GitID #57e5498)
+I: 2026-11-30 05:21:04.176 MMDVM Network Parameters
+I: 2026-11-30 05:21:04.176     Rpt Address: 127.0.0.1
+I: 2026-11-30 05:21:04.176     Rpt Port: 62032
+I: 2026-11-30 05:21:04.176     Local Address: 127.0.0.1
+I: 2026-11-30 05:21:04.177     Local Port: 62031
+M: 2026-11-30 05:21:04.177 MMDVM Network, Opening
+I: 2026-11-30 05:21:04.177 Opening UDP port on 62031
+M: 2026-11-30 05:21:04.177 Waiting for MMDVM to connect.....
+M: 2026-11-30 05:21:08.899 MMDVM has connected
+I: 2026-11-30 05:21:08.900 Rule trace: no
+I: 2026-11-30 05:21:08.906 Loaded 913 XLX reflectors
+I: 2026-11-30 05:21:08.906 XLX Network Parameters
+I: 2026-11-30 05:21:08.906     Id: 1234567
+I: 2026-11-30 05:21:08.906     Hosts file: /usr/local/etc/XLXHosts.txt
+I: 2026-11-30 05:21:08.906     Reload time: 60 minutes
+I: 2026-11-30 05:21:08.906     Local: random
+I: 2026-11-30 05:21:08.906     Port: 62030
+I: 2026-11-30 05:21:08.906     Slot: 2
+I: 2026-11-30 05:21:08.906     TG: 6
+I: 2026-11-30 05:21:08.906     Base: 64000
+I: 2026-11-30 05:21:08.906     Startup: XLX950
+I: 2026-11-30 05:21:08.906     Relink: 60 minutes
+I: 2026-11-30 05:21:08.906     User Control: enabled
+I: 2026-11-30 05:21:08.906     Module: E
+I: 2026-11-30 05:21:08.906 XLX: configuration message: N0CALL 438800000438800000Anytown, AA00 USA https://example.invalid WPSD MMDVM_MMDVM_HS_Hat
+M: 2026-11-30 05:21:08.906 XLX, Opening DMR Network
+M: 2026-11-30 05:21:08.906 XLX, Connecting to XLX950
+I: 2026-11-30 05:21:08.907 Voice Parameters
+I: 2026-11-30 05:21:08.907     Enabled: yes
+I: 2026-11-30 05:21:08.907     Language: en_US
+I: 2026-11-30 05:21:08.907     Directory: /usr/local/etc/DMR_Audio
+I: 2026-11-30 05:21:08.908 Remote Control Parameters
+I: 2026-11-30 05:21:08.908     Address: 127.0.0.1
+I: 2026-11-30 05:21:08.908     Port: 7643
+I: 2026-11-30 05:21:08.908 Opening UDP port on 7643
+I: 2026-11-30 05:21:08.908 DMR Network 1 Parameters
+I: 2026-11-30 05:21:08.908     Name: BM_3102_United_States
+I: 2026-11-30 05:21:08.908     Id: 123456704
+I: 2026-11-30 05:21:08.908     Address: 3102.master.brandmeister.network
+I: 2026-11-30 05:21:08.908     Port: 62031
+I: 2026-11-30 05:21:08.908     Local: random
+I: 2026-11-30 05:21:08.908     Location Data: yes
+I: 2026-11-30 05:21:08.939 BM_3102_United_States: configuration message: N0CALL 438800000438800000Anytown, AA00 USA https://example.invalid WPSD MMDVM_MMDVM_HS_Hat
+M: 2026-11-30 05:21:08.939 BM_3102_United_States, Opening DMR Network
+I: 2026-11-30 05:21:08.939     Rewrite RF: 2:TG9 -> 2:TG9
+I: 2026-11-30 05:21:08.939     Rewrite Net: 2:TG9 -> 2:TG9
+I: 2026-11-30 05:21:08.939     Rewrite RF: 2:94000-95000 -> 2:4000-5000
+I: 2026-11-30 05:21:08.939     Rewrite RF: 2:TG9990 -> 2:9990
+I: 2026-11-30 05:21:08.939     Rewrite Net: 2:4000-5000 -> 2:TG9
+I: 2026-11-30 05:21:08.939     Pass All TG: 1
+I: 2026-11-30 05:21:08.939     Pass All TG: 2
+I: 2026-11-30 05:21:08.939     Pass All PC: 1
+I: 2026-11-30 05:21:08.939     Pass All PC: 2
+I: 2026-11-30 05:21:08.940 Opening UDP port on 3769
+M: 2026-11-30 05:21:08.940 DMRGateway-20260911_WPSD is running
+D: 2026-11-30 05:21:18.990 XLX, Sending authorisation
+D: 2026-11-30 05:21:19.010 BM_3102_United_States, Sending authorisation
+D: 2026-11-30 05:21:19.041 XLX, Sending configuration
+D: 2026-11-30 05:21:19.081 BM_3102_United_States, Sending configuration
+M: 2026-11-30 05:21:19.082 XLX, Logged into the master successfully
+M: 2026-11-30 05:21:19.082 XLX, Linking to reflector XLX950 E
+M: 2026-11-30 05:21:19.133 BM_3102_United_States, Logged into the master successfully
+I: 2026-11-30 06:21:10.642 Loaded 913 XLX reflectors
+I: 2026-11-30 07:21:12.616 Loaded 913 XLX reflectors
+M: 2026-11-30 07:29:25.255 MMDVM Network, Closing
+M: 2026-11-30 07:29:25.255 BM_3102_United_States, Closing DMR Network
+M: 2026-11-30 07:29:25.255 XLX, Closing DMR Network
+I: 2026-11-30 07:29:25.256 DMRGateway-20260911_WPSD exited on receipt of SIGTERM
+I: 2026-11-30 07:31:25.806 This software is for use on amateur radio networks only,
+I: 2026-11-30 07:31:25.806 it is to be used for educational purposes only. Its use on
+I: 2026-11-30 07:31:25.807 commercial networks is strictly prohibited.
+I: 2026-11-30 07:31:25.807 Copyright(C) 2017-2024 by Jonathan Naylor, G4KLX and others
+M: 2026-11-30 07:31:25.807 DMRGateway-20260911_WPSD is starting
+M: 2026-11-30 07:31:25.807 Built 16:06:56 Sep 11 2026 (GitID #57e5498)
+I: 2026-11-30 07:31:25.807 MMDVM Network Parameters
+I: 2026-11-30 07:31:25.807     Rpt Address: 127.0.0.1
+I: 2026-11-30 07:31:25.807     Rpt Port: 62032
+I: 2026-11-30 07:31:25.807     Local Address: 127.0.0.1
+I: 2026-11-30 07:31:25.807     Local Port: 62031
+M: 2026-11-30 07:31:25.809 MMDVM Network, Opening
+I: 2026-11-30 07:31:25.810 Opening UDP port on 62031
+M: 2026-11-30 07:31:25.810 Waiting for MMDVM to connect.....
+M: 2026-11-30 07:31:42.376 MMDVM has connected
+I: 2026-11-30 07:31:42.376 Rule trace: no
+I: 2026-11-30 07:31:42.385 Loaded 913 XLX reflectors
+I: 2026-11-30 07:31:42.385 XLX Network Parameters
+I: 2026-11-30 07:31:42.385     Id: 1234567
+I: 2026-11-30 07:31:42.385     Hosts file: /usr/local/etc/XLXHosts.txt
+I: 2026-11-30 07:31:42.385     Reload time: 60 minutes
+I: 2026-11-30 07:31:42.385     Local: random
+I: 2026-11-30 07:31:42.385     Port: 62030
+I: 2026-11-30 07:31:42.385     Slot: 2
+I: 2026-11-30 07:31:42.385     TG: 6
+I: 2026-11-30 07:31:42.385     Base: 64000
+I: 2026-11-30 07:31:42.385     Startup: XLX950
+I: 2026-11-30 07:31:42.385     Relink: 60 minutes
+I: 2026-11-30 07:31:42.385     User Control: enabled
+I: 2026-11-30 07:31:42.385     Module: E
+I: 2026-11-30 07:31:42.386 XLX: configuration message: N0CALL 438800000438800000Anytown, AA00 USA https://example.invalid WPSD MMDVM_MMDVM_HS_Hat
+M: 2026-11-30 07:31:42.386 XLX, Opening DMR Network
+M: 2026-11-30 07:31:42.386 XLX, Connecting to XLX950
+I: 2026-11-30 07:31:42.386 Voice Parameters
+I: 2026-11-30 07:31:42.386     Enabled: yes
+I: 2026-11-30 07:31:42.386     Language: en_US
+I: 2026-11-30 07:31:42.386     Directory: /usr/local/etc/DMR_Audio
+I: 2026-11-30 07:31:42.400 Remote Control Parameters
+I: 2026-11-30 07:31:42.400     Address: 127.0.0.1
+I: 2026-11-30 07:31:42.400     Port: 7643
+I: 2026-11-30 07:31:42.400 Opening UDP port on 7643
+I: 2026-11-30 07:31:42.400 DMR Network 1 Parameters
+I: 2026-11-30 07:31:42.400     Name: BM_3102_United_States
+I: 2026-11-30 07:31:42.400     Id: 123456704
+I: 2026-11-30 07:31:42.400     Address: 3102.master.brandmeister.network
+I: 2026-11-30 07:31:42.400     Port: 62031
+I: 2026-11-30 07:31:42.401     Local: random
+I: 2026-11-30 07:31:42.401     Location Data: yes
+I: 2026-11-30 07:31:42.849 BM_3102_United_States: configuration message: N0CALL 438800000438800000Anytown, AA00 USA https://example.invalid WPSD MMDVM_MMDVM_HS_Hat
+M: 2026-11-30 07:31:42.849 BM_3102_United_States, Opening DMR Network
+I: 2026-11-30 07:31:42.849     Rewrite RF: 2:TG9 -> 2:TG9
+I: 2026-11-30 07:31:42.849     Rewrite Net: 2:TG9 -> 2:TG9
+I: 2026-11-30 07:31:42.849     Rewrite RF: 2:94000-95000 -> 2:4000-5000
+I: 2026-11-30 07:31:42.849     Rewrite RF: 2:TG9990 -> 2:9990
+I: 2026-11-30 07:31:42.849     Rewrite Net: 2:4000-5000 -> 2:TG9
+I: 2026-11-30 07:31:42.849     Pass All TG: 1
+I: 2026-11-30 07:31:42.849     Pass All TG: 2
+I: 2026-11-30 07:31:42.849     Pass All PC: 1
+I: 2026-11-30 07:31:42.849     Pass All PC: 2
+I: 2026-11-30 07:31:42.850 Opening UDP port on 3769
+M: 2026-11-30 07:31:42.850 DMRGateway-20260911_WPSD is running
+D: 2026-11-30 07:31:53.018 XLX, Sending authorisation
+D: 2026-11-30 07:31:53.040 BM_3102_United_States, Sending authorisation
+D: 2026-11-30 07:31:53.061 XLX, Sending configuration
+D: 2026-11-30 07:31:53.127 BM_3102_United_States, Sending configuration
+M: 2026-11-30 07:31:53.128 XLX, Logged into the master successfully
+M: 2026-11-30 07:31:53.128 XLX, Linking to reflector XLX950 E
+M: 2026-11-30 07:31:53.191 BM_3102_United_States, Logged into the master successfully
+I: 2026-11-30 08:31:45.013 Loaded 913 XLX reflectors
+I: 2026-11-30 09:31:46.972 Loaded 913 XLX reflectors
+I: 2026-11-30 10:31:49.061 Loaded 913 XLX reflectors
+I: 2026-11-30 11:31:51.104 Loaded 913 XLX reflectors
+I: 2026-11-30 12:31:53.038 Loaded 913 XLX reflectors
+I: 2026-11-30 13:31:55.020 Loaded 913 XLX reflectors
+I: 2026-11-30 14:31:56.964 Loaded 913 XLX reflectors
+I: 2026-11-30 15:31:58.874 Loaded 913 XLX reflectors
+I: 2026-11-30 16:32:00.821 Loaded 913 XLX reflectors
+I: 2026-11-30 17:32:02.842 Loaded 913 XLX reflectors

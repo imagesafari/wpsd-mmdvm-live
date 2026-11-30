@@ -1,0 +1,759 @@
+I: 2026-11-30 05:11:19.453 This software is for use on amateur radio networks only,
+I: 2026-11-30 05:11:19.453 it is to be used for educational purposes only. Its use on
+I: 2026-11-30 05:11:19.453 commercial networks is strictly prohibited.
+I: 2026-11-30 05:11:19.453 Copyright(C) 2015-2025 by Jonathan Naylor, G4KLX and others
+I: 2026-11-30 05:11:19.453 MMDVMHost-20261129_WPSD is starting
+I: 2026-11-30 05:11:19.453 Built 13:38:56 Nov 29 2026 (GitID #)
+I: 2026-11-30 05:11:19.453 General Parameters
+I: 2026-11-30 05:11:19.453     Callsign: N0CALL
+I: 2026-11-30 05:11:19.453     Id: 1234567
+I: 2026-11-30 05:11:19.454     Duplex: no
+I: 2026-11-30 05:11:19.454     Timeout: 240s
+I: 2026-11-30 05:11:19.454     D-Star: enabled
+I: 2026-11-30 05:11:19.454     DMR: enabled
+I: 2026-11-30 05:11:19.454     YSF: enabled
+I: 2026-11-30 05:11:19.454     P25: enabled
+I: 2026-11-30 05:11:19.454     NXDN: disabled
+I: 2026-11-30 05:11:19.454     M17: disabled
+I: 2026-11-30 05:11:19.454     POCSAG: disabled
+I: 2026-11-30 05:11:19.454     FM: disabled
+I: 2026-11-30 05:11:19.454 Modem Parameters
+I: 2026-11-30 05:11:19.454     Protocol: uart
+I: 2026-11-30 05:11:19.454     UART Port: /dev/ttyAMA0
+I: 2026-11-30 05:11:19.454     UART Speed: 115200
+I: 2026-11-30 05:11:19.454     RX Invert: no
+I: 2026-11-30 05:11:19.454     TX Invert: yes
+I: 2026-11-30 05:11:19.454     PTT Invert: no
+I: 2026-11-30 05:11:19.454     TX Delay: 100ms
+I: 2026-11-30 05:11:19.454     RX Offset: 0Hz
+I: 2026-11-30 05:11:19.454     TX Offset: 0Hz
+I: 2026-11-30 05:11:19.454     RX DC Offset: 0
+I: 2026-11-30 05:11:19.454     TX DC Offset: 0
+I: 2026-11-30 05:11:19.454     RF Level: 100.0%
+I: 2026-11-30 05:11:19.454     DMR Delay: 0 (0.0ms)
+I: 2026-11-30 05:11:19.454     RX Level: 50.0%
+I: 2026-11-30 05:11:19.454     CW Id TX Level: 50.0%
+I: 2026-11-30 05:11:19.454     D-Star TX Level: 50.0%
+I: 2026-11-30 05:11:19.454     DMR TX Level: 50.0%
+I: 2026-11-30 05:11:19.454     YSF TX Level: 50.0%
+I: 2026-11-30 05:11:19.454     P25 TX Level: 50.0%
+I: 2026-11-30 05:11:19.454     NXDN TX Level: 50.0%
+I: 2026-11-30 05:11:19.454     M17 TX Level: 50.0%
+I: 2026-11-30 05:11:19.454     POCSAG TX Level: 50.0%
+I: 2026-11-30 05:11:19.454     FM TX Level: 50.0%
+I: 2026-11-30 05:11:19.454     TX Frequency: 438800000Hz (438800000Hz)
+I: 2026-11-30 05:11:19.454     Use COS as Lockout: no
+M: 2026-11-30 05:11:19.460 Opening the MMDVM
+I: 2026-11-30 05:11:21.472 MMDVM protocol version: 1, description: MMDVM_HS_Hat-v1.4.17 20190529 14.7456MHz ADF7021 FW by CA6JAU GitID #cc451c4
+I: 2026-11-30 05:11:21.493 Display Parameters
+I: 2026-11-30 05:11:21.493     Type: OLED
+I: 2026-11-30 05:11:21.862 Opening network connections
+I: 2026-11-30 05:11:21.863 D-Star Network Parameters
+I: 2026-11-30 05:11:21.863     Gateway Address: 127.0.0.1
+I: 2026-11-30 05:11:21.863     Gateway Port: 20010
+I: 2026-11-30 05:11:21.863     Local Address: 
+I: 2026-11-30 05:11:21.863     Local Port: 20011
+I: 2026-11-30 05:11:21.863     Mode Hang: 20s
+M: 2026-11-30 05:11:21.863 Opening D-Star network connection
+I: 2026-11-30 05:11:21.863 Opening UDP port on 20011
+I: 2026-11-30 05:11:21.863 DMR Network Parameters
+I: 2026-11-30 05:11:21.863     Type: Gateway
+I: 2026-11-30 05:11:21.863     Remote Address: 127.0.0.1
+I: 2026-11-30 05:11:21.863     Remote Port: 62031
+I: 2026-11-30 05:11:21.863     Local Address: 127.0.0.1
+I: 2026-11-30 05:11:21.863     Local Port: 62032
+I: 2026-11-30 05:11:21.863     Jitter: 360ms
+I: 2026-11-30 05:11:21.863     Slot 1: disabled
+I: 2026-11-30 05:11:21.863     Slot 2: enabled
+I: 2026-11-30 05:11:21.863     Mode Hang: 20s
+I: 2026-11-30 05:11:21.864 Info Parameters
+I: 2026-11-30 05:11:21.864     Callsign: N0CALL
+I: 2026-11-30 05:11:21.864     RX Frequency: 438800000Hz
+I: 2026-11-30 05:11:21.864     TX Frequency: 438800000Hz
+I: 2026-11-30 05:11:21.864     Power: 1W
+M: 2026-11-30 05:11:21.864 DMR, Opening DMR Network
+I: 2026-11-30 05:11:21.864 Opening UDP port on 62032
+I: 2026-11-30 05:11:21.864 System Fusion Network Parameters
+I: 2026-11-30 05:11:21.864     Local Address: 127.0.0.1
+I: 2026-11-30 05:11:21.864     Local Port: 3200
+I: 2026-11-30 05:11:21.864     Gateway Address: 127.0.0.1
+I: 2026-11-30 05:11:21.864     Gateway Port: 4200
+I: 2026-11-30 05:11:21.864     Mode Hang: 20s
+M: 2026-11-30 05:11:21.864 Opening YSF network connection
+I: 2026-11-30 05:11:21.864 Opening UDP port on 3200
+I: 2026-11-30 05:11:21.864 P25 Network Parameters
+I: 2026-11-30 05:11:21.864     Gateway Address: 127.0.0.1
+I: 2026-11-30 05:11:21.864     Gateway Port: 42020
+I: 2026-11-30 05:11:21.864     Local Address: 
+I: 2026-11-30 05:11:21.864     Local Port: 32010
+I: 2026-11-30 05:11:21.864     Mode Hang: 20s
+M: 2026-11-30 05:11:21.864 Opening P25 network connection
+I: 2026-11-30 05:11:21.864 Opening UDP port on 32010
+I: 2026-11-30 05:11:21.864 RSSI
+I: 2026-11-30 05:11:21.864     Mapping File: /usr/local/etc/RSSI.dat
+I: 2026-11-30 05:11:21.864 Loaded 14 RSSI data mapping points from /usr/local/etc/RSSI.dat
+I: 2026-11-30 05:11:21.864 DMR Id Lookups
+I: 2026-11-30 05:11:21.864     File: /usr/local/etc/DMRIds.dat
+I: 2026-11-30 05:11:21.865     Reload: 24 hours
+I: 2026-11-30 05:11:21.865 Loading ID lookup table from /usr/local/etc/DMRIds.dat
+I: 2026-11-30 05:11:26.519 Loaded 318539 IDs to lookup table - /usr/local/etc/DMRIds.dat
+I: 2026-11-30 05:11:26.520 Starting protocol handlers
+I: 2026-11-30 05:11:26.520 Started the DMR Id lookup reload thread
+I: 2026-11-30 05:11:26.523 D-Star RF Parameters
+I: 2026-11-30 05:11:26.523     Module: B
+I: 2026-11-30 05:11:26.523     Self Only: yes
+I: 2026-11-30 05:11:26.523     Ack Reply: yes
+I: 2026-11-30 05:11:26.523     Ack message: BER
+I: 2026-11-30 05:11:26.523     Ack Time: 750ms
+I: 2026-11-30 05:11:26.523     Error Reply: yes
+I: 2026-11-30 05:11:26.523     Remote Gateway: no
+I: 2026-11-30 05:11:26.523     Mode Hang: 20s
+I: 2026-11-30 05:11:26.523 DMR RF Parameters
+I: 2026-11-30 05:11:26.523     Id: 1234567
+I: 2026-11-30 05:11:26.523     Color Code: 1
+I: 2026-11-30 05:11:26.523     Self Only: yes
+I: 2026-11-30 05:11:26.523     Embedded LC Only: no
+I: 2026-11-30 05:11:26.523     Dump Talker Alias Data: yes
+I: 2026-11-30 05:11:26.523     Prefixes: 0
+I: 2026-11-30 05:11:26.523     Call Hang: 3s
+I: 2026-11-30 05:11:26.523     TX Hang: 4s
+I: 2026-11-30 05:11:26.523     Mode Hang: 20s
+I: 2026-11-30 05:11:26.524     OVCM: off
+I: 2026-11-30 05:11:26.524     DMR Roaming Beacons Type: off
+I: 2026-11-30 05:11:26.524 YSF RF Parameters
+I: 2026-11-30 05:11:26.524     Low Deviation: no
+I: 2026-11-30 05:11:26.524     Remote Gateway: no
+I: 2026-11-30 05:11:26.524     TX Hang: 4s
+I: 2026-11-30 05:11:26.524     Self Only: yes
+I: 2026-11-30 05:11:26.524     Mode Hang: 20s
+I: 2026-11-30 05:11:26.524 P25 RF Parameters
+I: 2026-11-30 05:11:26.524     Id: 1234567
+I: 2026-11-30 05:11:26.524     NAC: $293
+I: 2026-11-30 05:11:26.524     UID Override: no
+I: 2026-11-30 05:11:26.524     Self Only: yes
+I: 2026-11-30 05:11:26.524     Remote Gateway: no
+I: 2026-11-30 05:11:26.524     TX Hang: 5s
+I: 2026-11-30 05:11:26.524     Mode Hang: 20s
+I: 2026-11-30 05:11:26.524 Remote Control Parameters
+I: 2026-11-30 05:11:26.524     Address: 127.0.0.1
+I: 2026-11-30 05:11:26.524     Port: 7642
+I: 2026-11-30 05:11:26.524 Opening UDP port on 7642
+I: 2026-11-30 05:11:26.540 Interfaces Info
+I: 2026-11-30 05:11:26.541     IPv4: lo:127.0.0.1
+I: 2026-11-30 05:11:26.541     IPv4: wlan0:192.0.2.10
+I: 2026-11-30 05:11:26.541     IPv6: lo:::1
+I: 2026-11-30 05:11:26.541     IPv6: wlan0:fd1a:819b:c803:4979:48f:3065:50ef:8197
+I: 2026-11-30 05:11:26.542     IPv6: wlan0:fe80::cab1:f252:c4b3:a90%wlan0
+I: 2026-11-30 05:11:26.542     Default interface is : wlan0
+I: 2026-11-30 05:11:26.542     IP to show: wlan0:192.0.2.10
+I: 2026-11-30 05:11:26.695 MMDVMHost-20261129_WPSD is running
+M: 2026-11-30 05:11:26.696 D-Star link status set to "Not linked          "
+M: 2026-11-30 05:11:26.859 D-Star, received network header from N0CALL  /INFO to CQCQCQ  
+M: 2026-11-30 05:11:28.820 D-Star, received network end of transmission from N0CALL  /INFO to CQCQCQ  , 2.5 seconds, 0% packet loss, BER: 0.0%
+M: 2026-11-30 05:11:49.309 DMR Slot 2, received network late entry from N0CALL to TG 6
+M: 2026-11-30 05:11:53.090 DMR Slot 2, received network end of voice transmission from N0CALL to TG 6, 4.1 seconds, 0% packet loss, BER: 0.0%
+M: 2026-11-30 05:14:24.279 DMR Slot 2, received RF voice header from N0CALL to TG 98003
+M: 2026-11-30 05:16:07.793 P25, received RF header
+M: 2026-11-30 05:16:07.982 P25, received RF voice transmission from N0CALL to TG 10400
+M: 2026-11-30 05:16:10.435 P25, received network transmission from 10999 to TG 9999
+M: 2026-11-30 05:16:11.153 P25, network end of transmission from 10999 to TG 9999, 1.1 seconds, 0% packet loss
+I: 2026-11-30 05:17:28.572 Stopped the DMR Id lookup reload thread
+I: 2026-11-30 05:17:28.573 Closing network connections
+M: 2026-11-30 05:17:28.573 Closing D-Star network connection
+M: 2026-11-30 05:17:28.573 DMR, Closing DMR Network
+M: 2026-11-30 05:17:28.573 Closing YSF network connection
+M: 2026-11-30 05:17:28.573 Closing P25 network connection
+I: 2026-11-30 05:17:28.573 Stopping protocol handlers
+I: 2026-11-30 05:17:28.573 MMDVMHost-20261129_WPSD has stopped
+M: 2026-11-30 05:17:28.573 Closing the MMDVM
+I: 2026-11-30 05:17:28.690 MMDVMHost-20261129_WPSD exited on receipt of SIGTERM
+I: 2026-11-30 05:17:50.128 This software is for use on amateur radio networks only,
+I: 2026-11-30 05:17:50.129 it is to be used for educational purposes only. Its use on
+I: 2026-11-30 05:17:50.129 commercial networks is strictly prohibited.
+I: 2026-11-30 05:17:50.129 Copyright(C) 2015-2025 by Jonathan Naylor, G4KLX and others
+I: 2026-11-30 05:17:50.129 MMDVMHost-20261129_WPSD is starting
+I: 2026-11-30 05:17:50.129 Built 13:38:56 Nov 29 2026 (GitID #)
+I: 2026-11-30 05:17:50.129 General Parameters
+I: 2026-11-30 05:17:50.129     Callsign: N0CALL
+I: 2026-11-30 05:17:50.129     Id: 1234567
+I: 2026-11-30 05:17:50.129     Duplex: no
+I: 2026-11-30 05:17:50.129     Timeout: 240s
+I: 2026-11-30 05:17:50.129     D-Star: enabled
+I: 2026-11-30 05:17:50.129     DMR: enabled
+I: 2026-11-30 05:17:50.129     YSF: enabled
+I: 2026-11-30 05:17:50.129     P25: enabled
+I: 2026-11-30 05:17:50.129     NXDN: disabled
+I: 2026-11-30 05:17:50.129     M17: disabled
+I: 2026-11-30 05:17:50.129     POCSAG: disabled
+I: 2026-11-30 05:17:50.129     FM: disabled
+I: 2026-11-30 05:17:50.129 Modem Parameters
+I: 2026-11-30 05:17:50.129     Protocol: uart
+I: 2026-11-30 05:17:50.129     UART Port: /dev/ttyAMA0
+I: 2026-11-30 05:17:50.129     UART Speed: 115200
+I: 2026-11-30 05:17:50.129     RX Invert: no
+I: 2026-11-30 05:17:50.129     TX Invert: yes
+I: 2026-11-30 05:17:50.129     PTT Invert: no
+I: 2026-11-30 05:17:50.129     TX Delay: 100ms
+I: 2026-11-30 05:17:50.129     RX Offset: 0Hz
+I: 2026-11-30 05:17:50.129     TX Offset: 0Hz
+I: 2026-11-30 05:17:50.129     RX DC Offset: 0
+I: 2026-11-30 05:17:50.129     TX DC Offset: 0
+I: 2026-11-30 05:17:50.129     RF Level: 100.0%
+I: 2026-11-30 05:17:50.130     DMR Delay: 0 (0.0ms)
+I: 2026-11-30 05:17:50.130     RX Level: 50.0%
+I: 2026-11-30 05:17:50.130     CW Id TX Level: 50.0%
+I: 2026-11-30 05:17:50.130     D-Star TX Level: 50.0%
+I: 2026-11-30 05:17:50.130     DMR TX Level: 50.0%
+I: 2026-11-30 05:17:50.130     YSF TX Level: 50.0%
+I: 2026-11-30 05:17:50.130     P25 TX Level: 50.0%
+I: 2026-11-30 05:17:50.130     NXDN TX Level: 50.0%
+I: 2026-11-30 05:17:50.130     M17 TX Level: 50.0%
+I: 2026-11-30 05:17:50.130     POCSAG TX Level: 50.0%
+I: 2026-11-30 05:17:50.130     FM TX Level: 50.0%
+I: 2026-11-30 05:17:50.130     TX Frequency: 438800000Hz (438800000Hz)
+I: 2026-11-30 05:17:50.130     Use COS as Lockout: no
+M: 2026-11-30 05:17:50.130 Opening the MMDVM
+I: 2026-11-30 05:17:52.142 MMDVM protocol version: 1, description: MMDVM_HS_Hat-v1.4.17 20190529 14.7456MHz ADF7021 FW by CA6JAU GitID #cc451c4
+I: 2026-11-30 05:17:52.162 Display Parameters
+I: 2026-11-30 05:17:52.162     Type: OLED
+I: 2026-11-30 05:17:52.512 Opening network connections
+I: 2026-11-30 05:17:52.512 D-Star Network Parameters
+I: 2026-11-30 05:17:52.512     Gateway Address: 127.0.0.1
+I: 2026-11-30 05:17:52.512     Gateway Port: 20010
+I: 2026-11-30 05:17:52.512     Local Address: 
+I: 2026-11-30 05:17:52.512     Local Port: 20011
+I: 2026-11-30 05:17:52.512     Mode Hang: 20s
+M: 2026-11-30 05:17:52.513 Opening D-Star network connection
+I: 2026-11-30 05:17:52.513 Opening UDP port on 20011
+I: 2026-11-30 05:17:52.513 DMR Network Parameters
+I: 2026-11-30 05:17:52.513     Type: Gateway
+I: 2026-11-30 05:17:52.513     Remote Address: 127.0.0.1
+I: 2026-11-30 05:17:52.513     Remote Port: 62031
+I: 2026-11-30 05:17:52.513     Local Address: 127.0.0.1
+I: 2026-11-30 05:17:52.513     Local Port: 62032
+I: 2026-11-30 05:17:52.513     Jitter: 360ms
+I: 2026-11-30 05:17:52.513     Slot 1: disabled
+I: 2026-11-30 05:17:52.513     Slot 2: enabled
+I: 2026-11-30 05:17:52.513     Mode Hang: 20s
+I: 2026-11-30 05:17:52.513 Info Parameters
+I: 2026-11-30 05:17:52.513     Callsign: N0CALL
+I: 2026-11-30 05:17:52.513     RX Frequency: 438800000Hz
+I: 2026-11-30 05:17:52.513     TX Frequency: 438800000Hz
+I: 2026-11-30 05:17:52.513     Power: 1W
+M: 2026-11-30 05:17:52.513 DMR, Opening DMR Network
+I: 2026-11-30 05:17:52.513 Opening UDP port on 62032
+I: 2026-11-30 05:17:52.513 System Fusion Network Parameters
+I: 2026-11-30 05:17:52.513     Local Address: 127.0.0.1
+I: 2026-11-30 05:17:52.513     Local Port: 3200
+I: 2026-11-30 05:17:52.513     Gateway Address: 127.0.0.1
+I: 2026-11-30 05:17:52.513     Gateway Port: 4200
+I: 2026-11-30 05:17:52.513     Mode Hang: 20s
+M: 2026-11-30 05:17:52.513 Opening YSF network connection
+I: 2026-11-30 05:17:52.513 Opening UDP port on 3200
+I: 2026-11-30 05:17:52.513 P25 Network Parameters
+I: 2026-11-30 05:17:52.513     Gateway Address: 127.0.0.1
+I: 2026-11-30 05:17:52.513     Gateway Port: 42020
+I: 2026-11-30 05:17:52.513     Local Address: 
+I: 2026-11-30 05:17:52.513     Local Port: 32010
+I: 2026-11-30 05:17:52.513     Mode Hang: 20s
+M: 2026-11-30 05:17:52.513 Opening P25 network connection
+I: 2026-11-30 05:17:52.513 Opening UDP port on 32010
+I: 2026-11-30 05:17:52.513 RSSI
+I: 2026-11-30 05:17:52.513     Mapping File: /usr/local/etc/RSSI.dat
+I: 2026-11-30 05:17:52.515 Loaded 14 RSSI data mapping points from /usr/local/etc/RSSI.dat
+I: 2026-11-30 05:17:52.515 DMR Id Lookups
+I: 2026-11-30 05:17:52.515     File: /usr/local/etc/DMRIds.dat
+I: 2026-11-30 05:17:52.515     Reload: 24 hours
+I: 2026-11-30 05:17:52.515 Loading ID lookup table from /usr/local/etc/DMRIds.dat
+I: 2026-11-30 05:17:56.879 Loaded 318611 IDs to lookup table - /usr/local/etc/DMRIds.dat
+I: 2026-11-30 05:17:56.880 Starting protocol handlers
+I: 2026-11-30 05:17:56.880 D-Star RF Parameters
+I: 2026-11-30 05:17:56.880     Module: B
+I: 2026-11-30 05:17:56.880     Self Only: yes
+I: 2026-11-30 05:17:56.880     Ack Reply: yes
+I: 2026-11-30 05:17:56.880     Ack message: BER
+I: 2026-11-30 05:17:56.881     Ack Time: 750ms
+I: 2026-11-30 05:17:56.881     Error Reply: yes
+I: 2026-11-30 05:17:56.881     Remote Gateway: no
+I: 2026-11-30 05:17:56.881     Mode Hang: 20s
+I: 2026-11-30 05:17:56.881 DMR RF Parameters
+I: 2026-11-30 05:17:56.881     Id: 1234567
+I: 2026-11-30 05:17:56.881     Color Code: 1
+I: 2026-11-30 05:17:56.881     Self Only: yes
+I: 2026-11-30 05:17:56.881     Embedded LC Only: no
+I: 2026-11-30 05:17:56.881     Dump Talker Alias Data: yes
+I: 2026-11-30 05:17:56.881     Prefixes: 0
+I: 2026-11-30 05:17:56.881     Call Hang: 3s
+I: 2026-11-30 05:17:56.881     TX Hang: 4s
+I: 2026-11-30 05:17:56.881     Mode Hang: 20s
+I: 2026-11-30 05:17:56.881     OVCM: off
+I: 2026-11-30 05:17:56.881     DMR Roaming Beacons Type: off
+I: 2026-11-30 05:17:56.881 YSF RF Parameters
+I: 2026-11-30 05:17:56.881     Low Deviation: no
+I: 2026-11-30 05:17:56.881     Remote Gateway: no
+I: 2026-11-30 05:17:56.881     TX Hang: 4s
+I: 2026-11-30 05:17:56.881     Self Only: yes
+I: 2026-11-30 05:17:56.881     Mode Hang: 20s
+I: 2026-11-30 05:17:56.881 P25 RF Parameters
+I: 2026-11-30 05:17:56.881     Id: 1234567
+I: 2026-11-30 05:17:56.881     NAC: $293
+I: 2026-11-30 05:17:56.881     UID Override: no
+I: 2026-11-30 05:17:56.881     Self Only: yes
+I: 2026-11-30 05:17:56.881     Remote Gateway: no
+I: 2026-11-30 05:17:56.881     TX Hang: 5s
+I: 2026-11-30 05:17:56.881     Mode Hang: 20s
+I: 2026-11-30 05:17:56.882 Remote Control Parameters
+I: 2026-11-30 05:17:56.882     Address: 127.0.0.1
+I: 2026-11-30 05:17:56.882     Port: 7642
+I: 2026-11-30 05:17:56.882 Opening UDP port on 7642
+I: 2026-11-30 05:17:56.882 Started the DMR Id lookup reload thread
+I: 2026-11-30 05:17:56.891 Interfaces Info
+I: 2026-11-30 05:17:56.893     IPv4: lo:127.0.0.1
+I: 2026-11-30 05:17:56.893     IPv4: wlan0:192.0.2.10
+I: 2026-11-30 05:17:56.893     IPv6: lo:::1
+I: 2026-11-30 05:17:56.893     IPv6: wlan0:fd1a:819b:c803:4979:48f:3065:50ef:8197
+I: 2026-11-30 05:17:56.893     IPv6: wlan0:fe80::cab1:f252:c4b3:a90%wlan0
+I: 2026-11-30 05:17:56.893     Default interface is : wlan0
+I: 2026-11-30 05:17:56.893     IP to show: wlan0:192.0.2.10
+I: 2026-11-30 05:17:57.032 MMDVMHost-20261129_WPSD is running
+M: 2026-11-30 05:17:57.032 D-Star link status set to "Not linked          "
+M: 2026-11-30 05:17:57.184 D-Star, received network header from N0CALL  /INFO to CQCQCQ  
+M: 2026-11-30 05:17:58.876 D-Star, received network end of transmission from N0CALL  /INFO to CQCQCQ  , 2.5 seconds, 0% packet loss, BER: 0.0%
+M: 2026-11-30 05:18:19.408 DMR Slot 2, received network late entry from N0CALL to TG 6
+M: 2026-11-30 05:18:23.561 DMR Slot 2, received network end of voice transmission from N0CALL to TG 6, 4.5 seconds, 0% packet loss, BER: 0.0%
+M: 2026-11-30 05:18:51.665 P25, received RF header
+M: 2026-11-30 05:18:51.856 P25, received RF voice transmission from N0CALL to TG 10400
+M: 2026-11-30 05:18:52.575 P25, received RF end of voice transmission from N0CALL to TG 10400, 0.7 seconds, BER: 0.1%, RSSI: -104/-47/-58 dBm
+M: 2026-11-30 05:18:53.943 P25, received network transmission from 10999 to TG 10400
+M: 2026-11-30 05:18:57.727 P25, network end of transmission from 10999 to TG 10400, 4.1 seconds, 0% packet loss
+M: 2026-11-30 05:19:01.446 P25, received RF header
+M: 2026-11-30 05:19:01.636 P25, received RF voice transmission from N0CALL to TG 10400
+M: 2026-11-30 05:19:02.717 P25, received RF end of voice transmission from N0CALL to TG 10400, 1.1 seconds, BER: 0.1%, RSSI: -100/-47/-54 dBm
+M: 2026-11-30 05:19:06.754 P25, received RF header
+M: 2026-11-30 05:19:06.944 P25, received RF voice transmission from N0CALL to TG 10400
+M: 2026-11-30 05:19:08.565 P25, received RF end of voice transmission from N0CALL to TG 10400, 1.6 seconds, BER: 0.0%, RSSI: -99/-47/-52 dBm
+I: 2026-11-30 05:19:51.900 Stopped the DMR Id lookup reload thread
+I: 2026-11-30 05:19:51.901 Closing network connections
+M: 2026-11-30 05:19:51.901 Closing D-Star network connection
+M: 2026-11-30 05:19:51.901 DMR, Closing DMR Network
+M: 2026-11-30 05:19:51.901 Closing YSF network connection
+M: 2026-11-30 05:19:51.901 Closing P25 network connection
+I: 2026-11-30 05:19:51.901 Stopping protocol handlers
+I: 2026-11-30 05:19:51.901 MMDVMHost-20261129_WPSD has stopped
+M: 2026-11-30 05:19:51.901 Closing the MMDVM
+I: 2026-11-30 05:19:52.017 MMDVMHost-20261129_WPSD exited on receipt of SIGTERM
+I: 2026-11-30 05:20:51.779 This software is for use on amateur radio networks only,
+I: 2026-11-30 05:20:51.779 it is to be used for educational purposes only. Its use on
+I: 2026-11-30 05:20:51.779 commercial networks is strictly prohibited.
+I: 2026-11-30 05:20:51.779 Copyright(C) 2015-2025 by Jonathan Naylor, G4KLX and others
+I: 2026-11-30 05:20:51.779 MMDVMHost-20261129_WPSD is starting
+I: 2026-11-30 05:20:51.779 Built 13:38:56 Nov 29 2026 (GitID #)
+I: 2026-11-30 05:20:51.779 General Parameters
+I: 2026-11-30 05:20:51.779     Callsign: N0CALL
+I: 2026-11-30 05:20:51.779     Id: 1234567
+I: 2026-11-30 05:20:51.779     Duplex: no
+I: 2026-11-30 05:20:51.779     Timeout: 240s
+I: 2026-11-30 05:20:51.779     D-Star: enabled
+I: 2026-11-30 05:20:51.779     DMR: enabled
+I: 2026-11-30 05:20:51.779     YSF: enabled
+I: 2026-11-30 05:20:51.779     P25: enabled
+I: 2026-11-30 05:20:51.779     NXDN: disabled
+I: 2026-11-30 05:20:51.779     M17: disabled
+I: 2026-11-30 05:20:51.779     POCSAG: disabled
+I: 2026-11-30 05:20:51.779     FM: disabled
+I: 2026-11-30 05:20:51.779 Modem Parameters
+I: 2026-11-30 05:20:51.779     Protocol: uart
+I: 2026-11-30 05:20:51.779     UART Port: /dev/ttyAMA0
+I: 2026-11-30 05:20:51.779     UART Speed: 115200
+I: 2026-11-30 05:20:51.779     RX Invert: no
+I: 2026-11-30 05:20:51.779     TX Invert: yes
+I: 2026-11-30 05:20:51.779     PTT Invert: no
+I: 2026-11-30 05:20:51.780     TX Delay: 100ms
+I: 2026-11-30 05:20:51.780     RX Offset: 0Hz
+I: 2026-11-30 05:20:51.780     TX Offset: 0Hz
+I: 2026-11-30 05:20:51.780     RX DC Offset: 0
+I: 2026-11-30 05:20:51.780     TX DC Offset: 0
+I: 2026-11-30 05:20:51.780     RF Level: 100.0%
+I: 2026-11-30 05:20:51.780     DMR Delay: 0 (0.0ms)
+I: 2026-11-30 05:20:51.780     RX Level: 50.0%
+I: 2026-11-30 05:20:51.780     CW Id TX Level: 50.0%
+I: 2026-11-30 05:20:51.780     D-Star TX Level: 50.0%
+I: 2026-11-30 05:20:51.780     DMR TX Level: 50.0%
+I: 2026-11-30 05:20:51.780     YSF TX Level: 50.0%
+I: 2026-11-30 05:20:51.780     P25 TX Level: 50.0%
+I: 2026-11-30 05:20:51.780     NXDN TX Level: 50.0%
+I: 2026-11-30 05:20:51.780     M17 TX Level: 50.0%
+I: 2026-11-30 05:20:51.780     POCSAG TX Level: 50.0%
+I: 2026-11-30 05:20:51.780     FM TX Level: 50.0%
+I: 2026-11-30 05:20:51.780     TX Frequency: 438800000Hz (438800000Hz)
+I: 2026-11-30 05:20:51.780     Use COS as Lockout: no
+M: 2026-11-30 05:20:51.780 Opening the MMDVM
+I: 2026-11-30 05:20:53.793 MMDVM protocol version: 1, description: MMDVM_HS_Hat-v1.4.17 20190529 14.7456MHz ADF7021 FW by CA6JAU GitID #cc451c4
+I: 2026-11-30 05:20:53.814 Display Parameters
+I: 2026-11-30 05:20:53.814     Type: OLED
+I: 2026-11-30 05:20:54.181 Opening network connections
+I: 2026-11-30 05:20:54.181 D-Star Network Parameters
+I: 2026-11-30 05:20:54.182     Gateway Address: 127.0.0.1
+I: 2026-11-30 05:20:54.182     Gateway Port: 20010
+I: 2026-11-30 05:20:54.182     Local Address: 
+I: 2026-11-30 05:20:54.182     Local Port: 20011
+I: 2026-11-30 05:20:54.182     Mode Hang: 20s
+M: 2026-11-30 05:20:54.182 Opening D-Star network connection
+I: 2026-11-30 05:20:54.182 Opening UDP port on 20011
+I: 2026-11-30 05:20:54.182 DMR Network Parameters
+I: 2026-11-30 05:20:54.182     Type: Gateway
+I: 2026-11-30 05:20:54.182     Remote Address: 127.0.0.1
+I: 2026-11-30 05:20:54.182     Remote Port: 62031
+I: 2026-11-30 05:20:54.182     Local Address: 127.0.0.1
+I: 2026-11-30 05:20:54.182     Local Port: 62032
+I: 2026-11-30 05:20:54.182     Jitter: 360ms
+I: 2026-11-30 05:20:54.182     Slot 1: disabled
+I: 2026-11-30 05:20:54.182     Slot 2: enabled
+I: 2026-11-30 05:20:54.182     Mode Hang: 20s
+I: 2026-11-30 05:20:54.182 Info Parameters
+I: 2026-11-30 05:20:54.182     Callsign: N0CALL
+I: 2026-11-30 05:20:54.182     RX Frequency: 438800000Hz
+I: 2026-11-30 05:20:54.182     TX Frequency: 438800000Hz
+I: 2026-11-30 05:20:54.182     Power: 1W
+M: 2026-11-30 05:20:54.182 DMR, Opening DMR Network
+I: 2026-11-30 05:20:54.183 Opening UDP port on 62032
+I: 2026-11-30 05:20:54.183 System Fusion Network Parameters
+I: 2026-11-30 05:20:54.183     Local Address: 127.0.0.1
+I: 2026-11-30 05:20:54.183     Local Port: 3200
+I: 2026-11-30 05:20:54.183     Gateway Address: 127.0.0.1
+I: 2026-11-30 05:20:54.183     Gateway Port: 4200
+I: 2026-11-30 05:20:54.183     Mode Hang: 20s
+M: 2026-11-30 05:20:54.183 Opening YSF network connection
+I: 2026-11-30 05:20:54.183 Opening UDP port on 3200
+I: 2026-11-30 05:20:54.183 P25 Network Parameters
+I: 2026-11-30 05:20:54.183     Gateway Address: 127.0.0.1
+I: 2026-11-30 05:20:54.183     Gateway Port: 42020
+I: 2026-11-30 05:20:54.183     Local Address: 
+I: 2026-11-30 05:20:54.183     Local Port: 32010
+I: 2026-11-30 05:20:54.183     Mode Hang: 20s
+M: 2026-11-30 05:20:54.183 Opening P25 network connection
+I: 2026-11-30 05:20:54.183 Opening UDP port on 32010
+I: 2026-11-30 05:20:54.183 RSSI
+I: 2026-11-30 05:20:54.183     Mapping File: /usr/local/etc/RSSI.dat
+I: 2026-11-30 05:20:54.183 Loaded 14 RSSI data mapping points from /usr/local/etc/RSSI.dat
+I: 2026-11-30 05:20:54.183 DMR Id Lookups
+I: 2026-11-30 05:20:54.183     File: /usr/local/etc/DMRIds.dat
+I: 2026-11-30 05:20:54.183     Reload: 24 hours
+I: 2026-11-30 05:20:54.184 Loading ID lookup table from /usr/local/etc/DMRIds.dat
+I: 2026-11-30 05:20:58.865 Loaded 318611 IDs to lookup table - /usr/local/etc/DMRIds.dat
+I: 2026-11-30 05:20:58.865 Starting protocol handlers
+I: 2026-11-30 05:20:58.865 Started the DMR Id lookup reload thread
+I: 2026-11-30 05:20:58.866 D-Star RF Parameters
+I: 2026-11-30 05:20:58.866     Module: B
+I: 2026-11-30 05:20:58.866     Self Only: yes
+I: 2026-11-30 05:20:58.866     Ack Reply: yes
+I: 2026-11-30 05:20:58.866     Ack message: BER
+I: 2026-11-30 05:20:58.866     Ack Time: 750ms
+I: 2026-11-30 05:20:58.866     Error Reply: yes
+I: 2026-11-30 05:20:58.866     Remote Gateway: no
+I: 2026-11-30 05:20:58.866     Mode Hang: 20s
+I: 2026-11-30 05:20:58.866 DMR RF Parameters
+I: 2026-11-30 05:20:58.866     Id: 1234567
+I: 2026-11-30 05:20:58.866     Color Code: 1
+I: 2026-11-30 05:20:58.866     Self Only: yes
+I: 2026-11-30 05:20:58.866     Embedded LC Only: no
+I: 2026-11-30 05:20:58.866     Dump Talker Alias Data: yes
+I: 2026-11-30 05:20:58.866     Prefixes: 0
+I: 2026-11-30 05:20:58.866     Call Hang: 3s
+I: 2026-11-30 05:20:58.866     TX Hang: 4s
+I: 2026-11-30 05:20:58.866     Mode Hang: 20s
+I: 2026-11-30 05:20:58.866     OVCM: off
+I: 2026-11-30 05:20:58.866     DMR Roaming Beacons Type: off
+I: 2026-11-30 05:20:58.866 YSF RF Parameters
+I: 2026-11-30 05:20:58.866     Low Deviation: no
+I: 2026-11-30 05:20:58.866     Remote Gateway: no
+I: 2026-11-30 05:20:58.866     TX Hang: 4s
+I: 2026-11-30 05:20:58.866     Self Only: yes
+I: 2026-11-30 05:20:58.866     Mode Hang: 20s
+I: 2026-11-30 05:20:58.866 P25 RF Parameters
+I: 2026-11-30 05:20:58.866     Id: 1234567
+I: 2026-11-30 05:20:58.866     NAC: $293
+I: 2026-11-30 05:20:58.866     UID Override: no
+I: 2026-11-30 05:20:58.866     Self Only: yes
+I: 2026-11-30 05:20:58.866     Remote Gateway: no
+I: 2026-11-30 05:20:58.866     TX Hang: 5s
+I: 2026-11-30 05:20:58.866     Mode Hang: 20s
+I: 2026-11-30 05:20:58.867 Remote Control Parameters
+I: 2026-11-30 05:20:58.867     Address: 127.0.0.1
+I: 2026-11-30 05:20:58.867     Port: 7642
+I: 2026-11-30 05:20:58.867 Opening UDP port on 7642
+I: 2026-11-30 05:20:58.875 Interfaces Info
+I: 2026-11-30 05:20:58.876     IPv4: lo:127.0.0.1
+I: 2026-11-30 05:20:58.876     IPv4: wlan0:192.0.2.10
+I: 2026-11-30 05:20:58.876     IPv6: lo:::1
+I: 2026-11-30 05:20:58.876     IPv6: wlan0:fd1a:819b:c803:4979:48f:3065:50ef:8197
+I: 2026-11-30 05:20:58.876     IPv6: wlan0:fe80::cab1:f252:c4b3:a90%wlan0
+I: 2026-11-30 05:20:58.876     Default interface is : wlan0
+I: 2026-11-30 05:20:58.876     IP to show: wlan0:192.0.2.10
+I: 2026-11-30 05:20:58.998 MMDVMHost-20261129_WPSD is running
+M: 2026-11-30 05:20:58.998 D-Star link status set to "Not linked          "
+M: 2026-11-30 05:20:59.137 D-Star, received network header from N0CALL  /INFO to CQCQCQ  
+M: 2026-11-30 05:21:00.819 D-Star, received network end of transmission from N0CALL  /INFO to CQCQCQ  , 2.5 seconds, 0% packet loss, BER: 0.0%
+M: 2026-11-30 05:21:21.291 DMR Slot 2, received network late entry from N0CALL to TG 6
+M: 2026-11-30 05:21:25.426 DMR Slot 2, received network end of voice transmission from N0CALL to TG 6, 4.5 seconds, 0% packet loss, BER: 0.0%
+M: 2026-11-30 05:30:28.363 YSF, received network data from N2CALL     to DG-ID 0 at REFLECTOR 
+M: 2026-11-30 05:30:28.368 YSF, received network end of transmission from N2CALL     to DG-ID 0, 0.2 seconds, 0% packet loss, BER: 0.0%
+M: 2026-11-30 05:50:53.883 DMR Slot 2, received RF late entry from N0CALL to TG 98003
+M: 2026-11-30 05:50:54.467 DMR Slot 2, received RF end of voice transmission from N0CALL to TG 98003, 0.8 seconds, BER: 0.5%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 05:51:19.079 P25, received RF voice transmission from N0CALL to TG 10400
+M: 2026-11-30 05:51:20.159 P25, received RF end of voice transmission from N0CALL to TG 10400, 1.1 seconds, BER: 0.1%, RSSI: -99/-47/-54 dBm
+M: 2026-11-30 05:51:21.524 P25, received network transmission from 10999 to TG 10400
+M: 2026-11-30 05:51:25.313 P25, network end of transmission from 10999 to TG 10400, 4.1 seconds, 0% packet loss
+M: 2026-11-30 05:51:48.659 P25, received RF voice transmission from N0CALL to TG 10400
+M: 2026-11-30 05:51:49.739 P25, received RF end of voice transmission from N0CALL to TG 10400, 1.1 seconds, BER: 0.1%, RSSI: -97/-47/-54 dBm
+M: 2026-11-30 05:51:52.208 P25, received RF header
+M: 2026-11-30 05:51:52.399 P25, received RF voice transmission from N0CALL to TG 10400
+M: 2026-11-30 05:51:53.659 P25, received RF end of voice transmission from N0CALL to TG 10400, 1.3 seconds, BER: 0.1%, RSSI: -103/-47/-54 dBm
+M: 2026-11-30 05:54:08.394 DMR Slot 2, received RF voice header from N0CALL to TG 6
+M: 2026-11-30 05:54:10.083 DMR Slot 2, received RF end of voice transmission from N0CALL to TG 6, 1.8 seconds, BER: 1.1%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 05:54:28.086 DMR Slot 2, received RF voice header from N0CALL to TG 6
+M: 2026-11-30 05:54:29.512 DMR Slot 2, received RF end of voice transmission from N0CALL to TG 6, 1.4 seconds, BER: 1.4%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 05:54:37.687 DMR Slot 2, received RF voice header from N0CALL to TG 6
+M: 2026-11-30 05:54:39.472 DMR Slot 2, received RF end of voice transmission from N0CALL to TG 6, 1.8 seconds, BER: 0.5%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 05:54:54.235 DMR Slot 2, received RF voice header from N0CALL to TG 98003
+M: 2026-11-30 05:54:55.614 DMR Slot 2, received RF end of voice transmission from N0CALL to TG 98003, 1.4 seconds, BER: 1.2%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 06:19:17.093 DMR Slot 2, received RF voice header from N0CALL to TG 98003
+M: 2026-11-30 06:19:18.062 DMR Slot 2, received RF end of voice transmission from N0CALL to TG 98003, 1.1 seconds, BER: 0.3%, RSSI: -53/-47/-48 dBm
+M: 2026-11-30 06:27:53.113 DMR Slot 2, received RF voice header from N0CALL to TG 98003
+M: 2026-11-30 06:27:54.366 DMR Slot 2, received RF end of voice transmission from N0CALL to TG 98003, 1.4 seconds, BER: 0.5%, RSSI: -49/-47/-47 dBm
+M: 2026-11-30 06:35:44.120 D-Star, received RF header from N0CALL  /     to CQCQCQ  
+M: 2026-11-30 06:35:45.220 D-Star, received RF end of transmission from N0CALL  /     to CQCQCQ  , 1.2 seconds, BER: 1.0%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 06:35:57.797 D-Star, received RF header from N0CALL  /     to        E
+M: 2026-11-30 06:35:58.997 D-Star, received RF end of transmission from N0CALL  /     to        E, 1.3 seconds, BER: 1.2%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 06:36:01.205 D-Star, received network header from N0CALL  /ECHO to CQCQCQ  
+M: 2026-11-30 06:36:02.434 D-Star, received network end of transmission from N0CALL  /ECHO to CQCQCQ  , 1.4 seconds, 0% packet loss, BER: 0.0%
+M: 2026-11-30 06:36:07.708 D-Star, received RF header from N0CALL  /     to        E
+M: 2026-11-30 06:36:10.295 D-Star, received RF end of transmission from N0CALL  /     to        E, 2.7 seconds, BER: 1.1%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 06:36:12.528 D-Star, received network header from N0CALL  /ECHO to CQCQCQ  
+M: 2026-11-30 06:36:15.133 D-Star, received network end of transmission from N0CALL  /ECHO to CQCQCQ  , 2.8 seconds, 0% packet loss, BER: 0.0%
+M: 2026-11-30 06:36:24.412 D-Star, received RF header from N0CALL  /     to        I
+M: 2026-11-30 06:36:24.681 D-Star, received RF end of transmission from N0CALL  /     to        I, 0.4 seconds, BER: 0.5%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 06:36:26.879 D-Star, received network header from N0CALL  /INFO to CQCQCQ  
+M: 2026-11-30 06:36:29.252 D-Star, received network end of transmission from N0CALL  /INFO to CQCQCQ  , 2.5 seconds, 0% packet loss, BER: 0.0%
+M: 2026-11-30 06:37:09.834 YSF, received RF late entry from N0CALL     to DG-ID 0
+M: 2026-11-30 06:37:09.900 YSF, received RF end of transmission from N0CALL     to DG-ID 0, 0.3 seconds, BER: 0.0%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 06:37:22.809 YSF, received RF header from N0CALL     to DG-ID 0
+M: 2026-11-30 06:37:25.192 YSF, received RF end of transmission from N0CALL     to DG-ID 0, 2.6 seconds, BER: 0.2%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 06:37:35.578 YSF, received RF header from N0CALL     to DG-ID 0
+M: 2026-11-30 06:37:36.753 YSF, received RF end of transmission from N0CALL     to DG-ID 0, 1.4 seconds, BER: 0.1%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 06:38:20.801 DMR Slot 2, received RF voice header from N0CALL to TG 6
+M: 2026-11-30 06:38:22.907 DMR Slot 2, received RF end of voice transmission from N0CALL to TG 6, 2.2 seconds, BER: 0.6%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 06:38:42.095 DMR Slot 2, received RF voice header from N0CALL to TG 6
+M: 2026-11-30 06:38:43.949 DMR Slot 2, received RF end of voice transmission from N0CALL to TG 6, 1.8 seconds, BER: 0.3%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 06:39:24.256 D-Star, received RF late entry from N0CALL  /     to CQCQCQ  
+M: 2026-11-30 06:39:24.309 D-Star, received RF end of transmission from N0CALL  /     to CQCQCQ  , 0.2 seconds, BER: 0.9%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 06:39:34.591 D-Star, received RF header from N0CALL  /     to REF001CL
+M: 2026-11-30 06:39:34.591 D-Star link status set to "Linking to REF001 C "
+M: 2026-11-30 06:39:34.671 D-Star link status set to "Linked to REF001 C  "
+M: 2026-11-30 06:39:35.019 D-Star, received RF end of transmission from N0CALL  /     to REF001CL, 0.6 seconds, BER: 1.3%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 06:39:37.251 D-Star, received network header from N0CALL  /INFO to CQCQCQ   via REF001 C
+M: 2026-11-30 06:39:44.163 D-Star, received network end of transmission from N0CALL  /INFO to CQCQCQ  , 7.1 seconds, 0% packet loss, BER: 0.0%
+M: 2026-11-30 06:40:38.757 D-Star, received RF late entry from N0CALL  /     to REF001CL
+M: 2026-11-30 06:40:40.329 D-Star, received RF end of transmission from N0CALL  /     to REF001CL, 1.7 seconds, BER: 1.1%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 06:41:32.396 DMR Slot 2, received RF voice header from N0CALL to TG 98003
+M: 2026-11-30 06:41:33.365 DMR Slot 2, received RF end of voice transmission from N0CALL to TG 98003, 1.1 seconds, BER: 0.6%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 06:44:43.745 D-Star, received RF header from N0CALL  /     to REF030CL
+M: 2026-11-30 06:44:43.746 D-Star link status set to "Linking to REF030 C "
+M: 2026-11-30 06:44:44.365 D-Star link status set to "Linked to REF030 C  "
+M: 2026-11-30 06:44:45.246 D-Star, received RF end of transmission from N0CALL  /     to REF030CL, 1.6 seconds, BER: 1.2%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 06:44:47.461 D-Star, received network header from N0CALL  /INFO to CQCQCQ   via REF030 C
+M: 2026-11-30 06:44:54.494 D-Star, received network end of transmission from N0CALL  /INFO to CQCQCQ  , 7.2 seconds, 0% packet loss, BER: 0.0%
+M: 2026-11-30 06:45:30.261 D-Star, received network header from N1CALL  /7100 to CQCQCQ   via REF030 C
+M: 2026-11-30 06:45:36.873 D-Star, received network end of transmission from N1CALL  /7100 to CQCQCQ  , 6.7 seconds, 0% packet loss, BER: 0.0%
+M: 2026-11-30 06:46:31.277 D-Star, received RF header from N0CALL  /     to REF030CL
+M: 2026-11-30 06:46:31.949 D-Star, received RF end of transmission from N0CALL  /     to REF030CL, 0.8 seconds, BER: 0.9%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 06:47:44.763 D-Star, received RF header from N0CALL  /     to CQCQCQ  
+M: 2026-11-30 06:47:45.809 D-Star, received RF end of transmission from N0CALL  /     to CQCQCQ  , 1.2 seconds, BER: 1.1%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 06:48:30.143 D-Star, received network header from N1CALL  /7100 to CQCQCQ   via REF030 C
+M: 2026-11-30 06:48:36.712 D-Star, received network end of transmission from N1CALL  /7100 to CQCQCQ  , 6.7 seconds, 0% packet loss, BER: 0.0%
+M: 2026-11-30 06:49:13.408 D-Star, received RF header from N0CALL  /     to        U
+M: 2026-11-30 06:49:13.408 D-Star link status set to "Not linked          "
+M: 2026-11-30 06:49:13.646 D-Star, received RF end of transmission from N0CALL  /     to        U, 0.4 seconds, BER: 0.8%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 06:49:15.864 D-Star, received network header from N0CALL  /INFO to CQCQCQ  
+M: 2026-11-30 06:49:18.222 D-Star, received network end of transmission from N0CALL  /INFO to CQCQCQ  , 2.5 seconds, 0% packet loss, BER: 0.0%
+M: 2026-11-30 06:49:26.025 D-Star, received RF header from N0CALL  /     to CQCQCQ  
+M: 2026-11-30 06:49:27.865 D-Star, received RF end of transmission from N0CALL  /     to CQCQCQ  , 2.0 seconds, BER: 1.0%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 06:49:33.053 D-Star, received RF header from N0CALL  /     to CQCQCQ  
+M: 2026-11-30 06:49:36.729 D-Star, received RF end of transmission from N0CALL  /     to CQCQCQ  , 3.8 seconds, BER: 1.1%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 06:49:44.371 D-Star, received RF header from N0CALL  /     to CQCQCQ  
+M: 2026-11-30 06:49:44.521 D-Star, received RF end of transmission from N0CALL  /     to CQCQCQ  , 0.3 seconds, BER: 1.3%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 06:50:14.202 D-Star, non repeater RF header received from N0CALL  
+M: 2026-11-30 06:50:18.993 D-Star, received RF header from N0CALL  /     to CQCQCQ  
+M: 2026-11-30 06:50:21.155 D-Star, received RF end of transmission from N0CALL  /     to CQCQCQ  , 2.3 seconds, BER: 0.8%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 06:55:21.737 P25, received RF voice transmission from N0CALL to TG 10400
+M: 2026-11-30 06:55:22.277 P25, received RF end of voice transmission from N0CALL to TG 10400, 0.5 seconds, BER: 0.7%, RSSI: -98/-47/-59 dBm
+M: 2026-11-30 06:55:53.170 YSF, received RF late entry from N0CALL     to DG-ID 0
+M: 2026-11-30 06:55:53.346 YSF, received RF end of transmission from N0CALL     to DG-ID 0, 0.4 seconds, BER: 0.2%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 07:01:49.887 YSF, received RF late entry from N0CALL     to DG-ID 0
+M: 2026-11-30 07:01:50.069 YSF, received RF end of transmission from N0CALL     to DG-ID 0, 0.4 seconds, BER: 0.2%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 07:01:54.918 YSF, received RF header from N0CALL     to DG-ID 0
+M: 2026-11-30 07:01:57.699 YSF, received RF end of transmission from N0CALL     to DG-ID 0, 3.0 seconds, BER: 0.2%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 07:02:07.700 YSF, received RF header from N0CALL     to DG-ID 0
+M: 2026-11-30 07:02:11.273 YSF, received RF end of transmission from N0CALL     to DG-ID 0, 3.8 seconds, BER: 0.2%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 07:02:15.470 YSF, received RF header from N0CALL     to DG-ID 0
+M: 2026-11-30 07:02:17.952 YSF, received RF end of transmission from N0CALL     to DG-ID 0, 2.7 seconds, BER: 0.2%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 07:02:33.657 YSF, received RF header from N0CALL     to DG-ID 0
+M: 2026-11-30 07:02:37.223 YSF, received RF end of transmission from N0CALL     to DG-ID 0, 3.8 seconds, BER: 0.2%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 07:13:03.511 D-Star, received RF header from N0CALL  /     to        E
+M: 2026-11-30 07:13:06.425 D-Star, received RF end of transmission from N0CALL  /     to        E, 3.1 seconds, BER: 1.0%, RSSI: -47/-47/-47 dBm
+M: 2026-11-30 07:13:08.650 D-Star, received network header from N0CALL  /ECHO to CQCQCQ  
+M: 2026-11-30 07:13:11.594 D-Star, received network end of transmission from N0CALL  /ECHO to CQCQCQ  , 3.1 seconds, 0% packet loss, BER: 0.0%
+I: 2026-11-30 07:31:24.943 This software is for use on amateur radio networks only,
+I: 2026-11-30 07:31:24.944 it is to be used for educational purposes only. Its use on
+I: 2026-11-30 07:31:24.944 commercial networks is strictly prohibited.
+I: 2026-11-30 07:31:24.944 Copyright(C) 2015-2025 by Jonathan Naylor, G4KLX and others
+I: 2026-11-30 07:31:24.944 MMDVMHost-20261129_WPSD is starting
+I: 2026-11-30 07:31:24.944 Built 13:38:56 Nov 29 2026 (GitID #)
+I: 2026-11-30 07:31:24.944 General Parameters
+I: 2026-11-30 07:31:24.944     Callsign: N0CALL
+I: 2026-11-30 07:31:24.944     Id: 1234567
+I: 2026-11-30 07:31:24.944     Duplex: no
+I: 2026-11-30 07:31:24.944     Timeout: 240s
+I: 2026-11-30 07:31:24.944     D-Star: enabled
+I: 2026-11-30 07:31:24.944     DMR: enabled
+I: 2026-11-30 07:31:24.944     YSF: enabled
+I: 2026-11-30 07:31:24.944     P25: enabled
+I: 2026-11-30 07:31:24.944     NXDN: disabled
+I: 2026-11-30 07:31:24.944     M17: disabled
+I: 2026-11-30 07:31:24.944     POCSAG: disabled
+I: 2026-11-30 07:31:24.944     FM: disabled
+I: 2026-11-30 07:31:24.944 Modem Parameters
+I: 2026-11-30 07:31:24.944     Protocol: uart
+I: 2026-11-30 07:31:24.944     UART Port: /dev/ttyAMA0
+I: 2026-11-30 07:31:24.944     UART Speed: 115200
+I: 2026-11-30 07:31:24.944     RX Invert: no
+I: 2026-11-30 07:31:24.944     TX Invert: yes
+I: 2026-11-30 07:31:24.944     PTT Invert: no
+I: 2026-11-30 07:31:24.944     TX Delay: 100ms
+I: 2026-11-30 07:31:24.944     RX Offset: 0Hz
+I: 2026-11-30 07:31:24.944     TX Offset: 0Hz
+I: 2026-11-30 07:31:24.944     RX DC Offset: 0
+I: 2026-11-30 07:31:24.944     TX DC Offset: 0
+I: 2026-11-30 07:31:24.944     RF Level: 100.0%
+I: 2026-11-30 07:31:24.944     DMR Delay: 0 (0.0ms)
+I: 2026-11-30 07:31:24.944     RX Level: 50.0%
+I: 2026-11-30 07:31:24.944     CW Id TX Level: 50.0%
+I: 2026-11-30 07:31:24.944     D-Star TX Level: 50.0%
+I: 2026-11-30 07:31:24.944     DMR TX Level: 50.0%
+I: 2026-11-30 07:31:24.944     YSF TX Level: 50.0%
+I: 2026-11-30 07:31:24.944     P25 TX Level: 50.0%
+I: 2026-11-30 07:31:24.944     NXDN TX Level: 50.0%
+I: 2026-11-30 07:31:24.944     M17 TX Level: 50.0%
+I: 2026-11-30 07:31:24.944     POCSAG TX Level: 50.0%
+I: 2026-11-30 07:31:24.944     FM TX Level: 50.0%
+I: 2026-11-30 07:31:24.944     TX Frequency: 438800000Hz (438800000Hz)
+I: 2026-11-30 07:31:24.944     Use COS as Lockout: no
+M: 2026-11-30 07:31:24.955 Opening the MMDVM
+I: 2026-11-30 07:31:26.967 MMDVM protocol version: 1, description: MMDVM_HS_Hat-v1.4.17 20190529 14.7456MHz ADF7021 FW by CA6JAU GitID #cc451c4
+I: 2026-11-30 07:31:26.987 Display Parameters
+I: 2026-11-30 07:31:26.987     Type: OLED
+I: 2026-11-30 07:31:27.395 Opening network connections
+I: 2026-11-30 07:31:27.395 D-Star Network Parameters
+I: 2026-11-30 07:31:27.395     Gateway Address: 127.0.0.1
+I: 2026-11-30 07:31:27.395     Gateway Port: 20010
+I: 2026-11-30 07:31:27.395     Local Address: 
+I: 2026-11-30 07:31:27.395     Local Port: 20011
+I: 2026-11-30 07:31:27.395     Mode Hang: 20s
+M: 2026-11-30 07:31:27.395 Opening D-Star network connection
+I: 2026-11-30 07:31:27.396 Opening UDP port on 20011
+I: 2026-11-30 07:31:27.396 DMR Network Parameters
+I: 2026-11-30 07:31:27.396     Type: Gateway
+I: 2026-11-30 07:31:27.396     Remote Address: 127.0.0.1
+I: 2026-11-30 07:31:27.396     Remote Port: 62031
+I: 2026-11-30 07:31:27.396     Local Address: 127.0.0.1
+I: 2026-11-30 07:31:27.396     Local Port: 62032
+I: 2026-11-30 07:31:27.396     Jitter: 360ms
+I: 2026-11-30 07:31:27.396     Slot 1: disabled
+I: 2026-11-30 07:31:27.396     Slot 2: enabled
+I: 2026-11-30 07:31:27.396     Mode Hang: 20s
+I: 2026-11-30 07:31:27.396 Info Parameters
+I: 2026-11-30 07:31:27.396     Callsign: N0CALL
+I: 2026-11-30 07:31:27.396     RX Frequency: 438800000Hz
+I: 2026-11-30 07:31:27.396     TX Frequency: 438800000Hz
+I: 2026-11-30 07:31:27.396     Power: 1W
+M: 2026-11-30 07:31:27.396 DMR, Opening DMR Network
+I: 2026-11-30 07:31:27.396 Opening UDP port on 62032
+I: 2026-11-30 07:31:27.396 System Fusion Network Parameters
+I: 2026-11-30 07:31:27.396     Local Address: 127.0.0.1
+I: 2026-11-30 07:31:27.396     Local Port: 3200
+I: 2026-11-30 07:31:27.396     Gateway Address: 127.0.0.1
+I: 2026-11-30 07:31:27.396     Gateway Port: 4200
+I: 2026-11-30 07:31:27.396     Mode Hang: 20s
+M: 2026-11-30 07:31:27.396 Opening YSF network connection
+I: 2026-11-30 07:31:27.396 Opening UDP port on 3200
+I: 2026-11-30 07:31:27.396 P25 Network Parameters
+I: 2026-11-30 07:31:27.396     Gateway Address: 127.0.0.1
+I: 2026-11-30 07:31:27.396     Gateway Port: 42020
+I: 2026-11-30 07:31:27.396     Local Address: 
+I: 2026-11-30 07:31:27.396     Local Port: 32010
+I: 2026-11-30 07:31:27.396     Mode Hang: 20s
+M: 2026-11-30 07:31:27.396 Opening P25 network connection
+I: 2026-11-30 07:31:27.396 Opening UDP port on 32010
+I: 2026-11-30 07:31:27.396 RSSI
+I: 2026-11-30 07:31:27.396     Mapping File: /usr/local/etc/RSSI.dat
+I: 2026-11-30 07:31:27.406 Loaded 14 RSSI data mapping points from /usr/local/etc/RSSI.dat
+I: 2026-11-30 07:31:27.406 DMR Id Lookups
+I: 2026-11-30 07:31:27.406     File: /usr/local/etc/DMRIds.dat
+I: 2026-11-30 07:31:27.406     Reload: 24 hours
+I: 2026-11-30 07:31:27.406 Loading ID lookup table from /usr/local/etc/DMRIds.dat
+I: 2026-11-30 07:31:32.351 Loaded 318611 IDs to lookup table - /usr/local/etc/DMRIds.dat
+I: 2026-11-30 07:31:32.356 Starting protocol handlers
+I: 2026-11-30 07:31:32.356 Started the DMR Id lookup reload thread
+I: 2026-11-30 07:31:32.358 D-Star RF Parameters
+I: 2026-11-30 07:31:32.358     Module: B
+I: 2026-11-30 07:31:32.358     Self Only: yes
+I: 2026-11-30 07:31:32.358     Ack Reply: yes
+I: 2026-11-30 07:31:32.358     Ack message: BER
+I: 2026-11-30 07:31:32.358     Ack Time: 750ms
+I: 2026-11-30 07:31:32.358     Error Reply: yes
+I: 2026-11-30 07:31:32.358     Remote Gateway: no
+I: 2026-11-30 07:31:32.358     Mode Hang: 20s
+I: 2026-11-30 07:31:32.359 DMR RF Parameters
+I: 2026-11-30 07:31:32.359     Id: 1234567
+I: 2026-11-30 07:31:32.359     Color Code: 1
+I: 2026-11-30 07:31:32.359     Self Only: yes
+I: 2026-11-30 07:31:32.359     Embedded LC Only: no
+I: 2026-11-30 07:31:32.359     Dump Talker Alias Data: yes
+I: 2026-11-30 07:31:32.359     Prefixes: 0
+I: 2026-11-30 07:31:32.359     Call Hang: 3s
+I: 2026-11-30 07:31:32.359     TX Hang: 4s
+I: 2026-11-30 07:31:32.359     Mode Hang: 20s
+I: 2026-11-30 07:31:32.359     OVCM: off
+I: 2026-11-30 07:31:32.359     DMR Roaming Beacons Type: off
+I: 2026-11-30 07:31:32.359 YSF RF Parameters
+I: 2026-11-30 07:31:32.359     Low Deviation: no
+I: 2026-11-30 07:31:32.359     Remote Gateway: no
+I: 2026-11-30 07:31:32.359     TX Hang: 4s
+I: 2026-11-30 07:31:32.359     Self Only: yes
+I: 2026-11-30 07:31:32.359     Mode Hang: 20s
+I: 2026-11-30 07:31:32.359 P25 RF Parameters
+I: 2026-11-30 07:31:32.360     Id: 1234567
+I: 2026-11-30 07:31:32.360     NAC: $293
+I: 2026-11-30 07:31:32.360     UID Override: no
+I: 2026-11-30 07:31:32.360     Self Only: yes
+I: 2026-11-30 07:31:32.360     Remote Gateway: no
+I: 2026-11-30 07:31:32.360     TX Hang: 5s
+I: 2026-11-30 07:31:32.360     Mode Hang: 20s
+I: 2026-11-30 07:31:32.360 Remote Control Parameters
+I: 2026-11-30 07:31:32.360     Address: 127.0.0.1
+I: 2026-11-30 07:31:32.360     Port: 7642
+I: 2026-11-30 07:31:32.360 Opening UDP port on 7642
+I: 2026-11-30 07:31:32.370 Interfaces Info
+I: 2026-11-30 07:31:32.374     IPv4: lo:127.0.0.1
+I: 2026-11-30 07:31:32.374     IPv4: wlan0:192.0.2.10
+I: 2026-11-30 07:31:32.374     IPv6: lo:::1
+I: 2026-11-30 07:31:32.374     IPv6: wlan0:fd1a:819b:c803:4979:48f:3065:50ef:8197
+I: 2026-11-30 07:31:32.374     IPv6: wlan0:fe80::cab1:f252:c4b3:a90%wlan0
+I: 2026-11-30 07:31:32.374     Default interface is : wlan0
+I: 2026-11-30 07:31:32.374     IP to show: wlan0:192.0.2.10
+I: 2026-11-30 07:31:32.527 MMDVMHost-20261129_WPSD is running
+M: 2026-11-30 07:31:32.528 D-Star link status set to "Not linked          "
+M: 2026-11-30 07:31:54.457 DMR Slot 2, received network voice header from N0CALL to TG 6
+M: 2026-11-30 07:31:59.478 DMR Slot 2, received network end of voice transmission from N0CALL to TG 6, 5.2 seconds, 0% packet loss, BER: 0.0%
+M: 2026-11-30 07:33:46.692 D-Star, received network header from N0CALL  /INFO to CQCQCQ  
+M: 2026-11-30 07:33:49.034 D-Star, received network end of transmission from N0CALL  /INFO to CQCQCQ  , 2.5 seconds, 0% packet loss, BER: 0.0%

@@ -1,0 +1,175 @@
+:root {
+  --bg: #f6f7f9; --fg: #1b1f24; --muted: #5f6b7a; --line: #e3e6ea; --card: #fff;
+  --accent: #175cd3; --warn: #b54708; --bad: #c4320a;
+  /* Radio states. Each pairs a text colour (>= 4.5:1 on its tint) with a tint. */
+  --tx: #b42318; --tx-tint: #fde8e6;
+  --rx: #106a2f; --rx-tint: #e3f4e8;
+  --sb: #8a4a00; --sb-tint: #fdf0d9;
+  --idle: #475467; --idle-tint: #eef1f4;
+  --off-tint: #fdeae4;
+  font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1216; --fg: #e6e8eb; --muted: #97a1ae; --line: #262b33; --card: #171b21;
+    --accent: #6ea8fe; --warn: #f0b429; --bad: #ff7b6b;
+    --tx: #ff8a7f; --tx-tint: #3a1714;
+    --rx: #5fd38a; --rx-tint: #12301e;
+    --sb: #f6c35b; --sb-tint: #35270b;
+    --idle: #aab4c0; --idle-tint: #1f252d;
+    --off-tint: #36190f;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); }
+a { color: var(--accent); text-decoration: none; }
+a:hover, a:focus-visible { text-decoration: underline; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+.muted { color: var(--muted); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Header */
+header { display: grid; grid-template-columns: 1fr auto; gap: 8px 16px; align-items: center;
+         padding: 12px 16px; border-bottom: 1px solid var(--line); background: var(--card); }
+.id { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+h1 { margin: 0; font-size: 20px; letter-spacing: .01em; }
+.h1-sub { font-weight: 500; color: var(--muted); }
+.right { display: flex; gap: 12px; align-items: center; }
+.right a { padding: 10px 4px; }
+h2 { margin: 0 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.pill { font-size: 12px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); white-space: nowrap; }
+.pill.on { border-color: var(--rx); color: var(--rx); }
+.pill.off { color: var(--muted); }
+.pill.bad { border-color: var(--bad); color: var(--bad); }
+
+/* Mode strip: what each mode is doing. The state is in the text, not only the colour. */
+.modes { grid-column: 1 / -1; list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.mode { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; padding: 3px 10px;
+        border-radius: 999px; border: 1px solid var(--line); background: var(--card); }
+.mode .ms { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+.mode .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--rx); }
+.mode.m-tx { color: var(--tx); background: var(--tx-tint); border-color: transparent; font-weight: 600; }
+.mode.m-rx { color: var(--rx); background: var(--rx-tint); border-color: transparent; font-weight: 600; }
+.mode.m-standby { color: var(--sb); background: var(--sb-tint); border-color: transparent; font-weight: 600; }
+.mode.m-tx .ms, .mode.m-rx .ms, .mode.m-standby .ms { color: inherit; }
+.mode.m-tx .dot { background: var(--tx); }
+.mode.m-standby .dot { background: var(--sb); }
+.mode.m-locked { opacity: .55; }
+.mode.m-locked .dot, .mode.m-paused .dot, .mode.m-offline .dot { background: var(--muted); }
+.mode.m-paused .mn { text-decoration: line-through; }
+.mode.m-paused { color: var(--muted); }
+
+main { padding: 16px; display: grid; gap: 16px; max-width: 1200px; margin: 0 auto; }
+section { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+
+/* Now card: always present. Its state sets the tint and the accent bar. */
+.now { padding: 0; overflow: hidden; border-left: 6px solid var(--idle); }
+.now.st-tx { border-left-color: var(--tx); }
+.now.st-rx { border-left-color: var(--rx); }
+.now.st-standby { border-left-color: var(--sb); }
+.now.st-offline { border-left-color: var(--bad); }
+.now-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px;
+            padding: 10px 14px; background: var(--idle-tint); }
+.st-tx .now-head { background: var(--tx-tint); }
+.st-rx .now-head { background: var(--rx-tint); }
+.st-standby .now-head { background: var(--sb-tint); }
+.st-offline .now-head { background: var(--off-tint); }
+.now-state { font-weight: 700; font-size: 15px; letter-spacing: .02em; color: var(--idle); }
+.st-tx .now-state { color: var(--tx); }
+.st-rx .now-state { color: var(--rx); }
+.st-standby .now-state { color: var(--sb); }
+.st-offline .now-state { color: var(--bad); }
+.now-state .glyph { display: inline-block; width: 1.1em; text-align: center; }
+.st-tx .glyph, .st-rx .glyph { animation: pulse 1s ease-in-out infinite alternate; }
+@keyframes pulse { from { opacity: 1; } to { opacity: .35; } }
+@media (prefers-reduced-motion: reduce) { .glyph { animation: none !important; } }
+.now-detail { font-variant-numeric: tabular-nums; color: var(--fg); font-weight: 600; }
+.now-body { padding: 12px 14px 4px; display: grid; gap: 12px; }
+.call-block { display: grid; grid-template-columns: auto 1fr; gap: 4px 18px; align-items: center; }
+.now-body.dim .call-block { opacity: .62; }
+.big-mode { grid-row: span 2; display: flex; flex-direction: column; align-items: flex-start; justify-content: center;
+            min-width: 108px; padding: 8px 12px; border-radius: 8px; background: var(--idle-tint); color: var(--idle); }
+.st-tx .big-mode { background: var(--tx-tint); color: var(--tx); }
+.st-rx .big-mode { background: var(--rx-tint); color: var(--rx); }
+.st-standby .big-mode { background: var(--sb-tint); color: var(--sb); }
+.big-mode b { font-size: 28px; line-height: 1.05; letter-spacing: .01em; }
+.big-mode span { font-size: 13px; font-weight: 600; }
+.who { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; min-width: 0; }
+.who .flag { width: 30px; height: 20px; object-fit: cover; border-radius: 3px; box-shadow: 0 0 0 1px var(--line); }
+.who .call { font-size: 26px; font-weight: 700; letter-spacing: .02em; }
+.who .name { font-size: 18px; }
+.who .loc { flex-basis: 100%; color: var(--muted); font-size: 14px; }
+.what { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 15px; }
+.what .k { color: var(--muted); }
+.now-foot { padding: 4px 14px 12px; color: var(--muted); font-size: 13px; }
+.now-foot:empty { padding: 0 0 8px; }
+.now-foot b { color: var(--fg); }
+
+.links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.links li { display: flex; gap: 6px; align-items: baseline; }
+.state { width: 8px; height: 8px; border-radius: 50%; display: inline-block; background: var(--muted); }
+.state.up { background: var(--rx); }
+
+/* Last heard */
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th { font-size: 12px; color: var(--muted); font-weight: 500; }
+td.num, th.num { text-align: right; }
+tr.active td { background: var(--rx-tint); }
+tr.active.tx td { background: var(--tx-tint); }
+.call-cell b { font-weight: 600; }
+.tflag { width: 18px; height: 12px; object-fit: cover; border-radius: 2px; vertical-align: -1px; margin-right: 6px; box-shadow: 0 0 0 1px var(--line); }
+.sub { color: var(--muted); font-size: 12px; margin-left: 6px; }
+.warn { color: var(--warn); }
+.bad { color: var(--bad); }
+
+footer { padding: 8px 16px 20px; font-size: 12px; text-align: center; }
+.t-warm { color: var(--warn); }
+.t-hot { color: var(--bad); font-weight: 600; }
+
+.banner { position: sticky; top: 0; z-index: 10; padding: 8px 16px; text-align: center; font-size: 14px;
+          background: var(--sb-tint); color: var(--sb); border-bottom: 1px solid var(--line); }
+body.stale main, body.stale header .modes { opacity: .55; }
+
+/* Phones: header stacks, cards go edge to edge, last-heard rows become cards. */
+@media (max-width: 640px) {
+  header { grid-template-columns: 1fr; padding: 10px 12px; }
+  .right { justify-content: space-between; }
+  main { padding: 10px 8px; gap: 10px; }
+  section { padding: 10px 12px; border-radius: 8px; }
+  .now { padding: 0; }
+  .call-block { grid-template-columns: 1fr; }
+  .big-mode { grid-row: auto; flex-direction: row; align-items: baseline; gap: 8px; min-width: 0; }
+  .big-mode b { font-size: 24px; }
+  .who .call { font-size: 24px; }
+  .links { flex-direction: column; gap: 6px; }
+  footer { padding: 6px 12px 16px; }
+
+  .table-wrap { overflow: visible; }
+  table thead { display: none; }
+  table, tbody { display: block; }
+  /* Line 1: callsign … time. Line 2: target … mode. Line 3: source and stats.
+     The first two pairs each fill their line, so the stats always wrap below. */
+  tbody tr {
+    display: flex; flex-wrap: wrap; align-items: baseline;
+    gap: 2px 8px; padding: 8px 4px; border-bottom: 1px solid var(--line);
+  }
+  tbody tr.active { background: var(--rx-tint); border-radius: 6px; }
+  tbody tr.active.tx { background: var(--tx-tint); }
+  tbody tr.active td { background: none; }
+  td { border: 0; padding: 0; white-space: normal; }
+  td[colspan] { flex: 1 1 100%; }
+  .c-call   { order: 1; flex: 0 1 calc(100% - 9rem); min-width: 0; font-size: 15px; }
+  .c-time   { order: 2; flex: 1 0 8rem; text-align: right; color: var(--muted); font-size: 12px; white-space: nowrap; }
+  .c-target { order: 3; flex: 0 1 calc(100% - 9rem); min-width: 0; overflow-wrap: anywhere; }
+  .c-mode   { order: 4; flex: 1 0 8rem; text-align: right; color: var(--muted); font-size: 12px; white-space: nowrap; }
+  .c-src, .c-dur, .c-loss, .c-ber, .c-sig { order: 5; margin-right: 6px; font-size: 12px; color: var(--muted); text-align: left; }
+  td.c-loss:empty, td.c-ber:empty, td.c-sig:empty { display: none; }
+  .c-dur::before  { content: "· "; }
+  .c-loss:not(:empty)::before { content: "loss "; }
+  .c-ber:not(:empty)::before  { content: "BER "; }
+  .c-sig:not(:empty)::before  { content: "signal "; }
+  .c-loss.warn, .c-ber.warn { color: var(--warn); }
+  .c-loss.bad, .c-ber.bad { color: var(--bad); }
+}

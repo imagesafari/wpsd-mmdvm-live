@@ -1,0 +1,112 @@
+[
+    {
+        "time": "2026-11-30 07:33:49",
+        "mode": "D-Star",
+        "call": "N0CALL",
+        "id": "INFO",
+        "target": "CQCQCQ  ",
+        "source": "Net",
+        "duration": "2.5",
+        "loss": "0%",
+        "ber": "0.0%"
+    },
+    {
+        "time": "2026-11-30 07:31:59",
+        "mode": "DMR Slot 2",
+        "call": "N0CALL",
+        "id": "",
+        "target": "TG 6",
+        "source": "Net",
+        "duration": "5.2",
+        "loss": "0%",
+        "ber": "0.0%"
+    },
+    {
+        "time": "2026-11-30 07:13:11",
+        "mode": "D-Star",
+        "call": "N0CALL",
+        "id": "ECHO",
+        "target": "CQCQCQ  ",
+        "source": "Net",
+        "duration": "3.1",
+        "loss": "0%",
+        "ber": "0.0%"
+    },
+    {
+        "time": "2026-11-30 07:13:06",
+        "mode": "D-Star",
+        "call": "N0CALL",
+        "id": "",
+        "target": "E",
+        "source": "RF",
+        "duration": "3.1",
+        "loss": "0%",
+        "ber": "1.0%"
+    },
+    {
+        "time": "2026-11-30 07:02:37",
+        "mode": "YSF",
+        "call": "N0CALL",
+        "id": "",
+        "target": "DG-ID 0",
+        "source": "RF",
+        "duration": "3.8",
+        "loss": "0%",
+        "ber": "0.2%"
+    },
+    {
+        "time": "2026-11-30 06:55:22",
+        "mode": "P25",
+        "call": "N0CALL",
+        "id": "",
+        "target": "TG 10400",
+        "source": "RF",
+        "duration": "0.5",
+        "loss": "0%",
+        "ber": "0.7%"
+    },
+    {
+        "time": "2026-11-30 06:48:36",
+        "mode": "D-Star",
+        "call": "N1CALL",
+        "id": "7100",
+        "target": "CQCQCQ  ",
+        "source": "Net",
+        "duration": "6.7",
+        "loss": "0%",
+        "ber": "0.0%"
+    },
+    {
+        "time": "2026-11-30 06:41:33",
+        "mode": "DMR Slot 2",
+        "call": "N0CALL",
+        "id": "",
+        "target": "TG 98003",
+        "source": "RF",
+        "duration": "1.1",
+        "loss": "0%",
+        "ber": "0.6%"
+    },
+    {
+        "time": "2026-11-30 05:51:25",
+        "mode": "P25",
+        "call": "MMDVM",
+        "id": "",
+        "target": "TG 10400",
+        "source": "Net",
+        "duration": "4.1",
+        "loss": "0%",
+        "ber": "---"
+    },
+    {
+        "time": "2026-11-30 05:30:28",
+        "mode": "YSF",
+        "call": "N2CALL",
+        "id": "",
+        "target": "DG-ID 0",
+        "source": "Net",
+        "duration": "0.2",
+        "loss": "0%",
+        "ber": "0.0%"
+    }
+]

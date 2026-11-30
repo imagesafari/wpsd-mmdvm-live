@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470" role="img" aria-label="WPSD dashboard vs mmdvm-live, five measures">
+<title>WPSD dashboard vs mmdvm-live, five measures</title>
+<rect width="760" height="470" rx="8" fill="#ffffff"/>
+<text x="20" y="22" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="600" fill="#191919" text-anchor="start">WPSD dashboard vs mmdvm-live — lower is better on every row</text>
+<rect x="20" y="34" width="12" height="12" rx="3" fill="#257de0"/>
+<text x="38" y="44" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="start">WPSD dashboard</text>
+<rect x="180" y="34" width="12" height="12" rx="3" fill="#f47230"/>
+<text x="198" y="44" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="start">mmdvm-live</text>
+<text x="20" y="70" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Time until the last-heard list shows</text>
+<text x="740" y="70" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700" fill="#191919" text-anchor="end">16× faster</text>
+<text x="122" y="93" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="end">WPSD dashboard</text>
+<path d="M132,80 H666.0 A4,4 0 0 1 670.0,84 V94 A4,4 0 0 1 666.0,98 H132 Z" fill="#257de0"/>
+<text x="678.0" y="93" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#191919" text-anchor="start">3.53 s</text>
+<text x="122" y="113" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="end">mmdvm-live</text>
+<path d="M132,100 H162.4052065647991 A4,4 0 0 1 166.4052065647991,104 V114 A4,4 0 0 1 162.4052065647991,118 H132 Z" fill="#f47230"/>
+<text x="174.4052065647991" y="113" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#191919" text-anchor="start">0.23 s</text>
+<line x1="132" y1="76" x2="132" y2="122" stroke="#c2c2c2" stroke-width="1"/>
+<text x="20" y="150" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Extra CPU with one tab open (whole Pi)</text>
+<text x="740" y="150" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700" fill="#191919" text-anchor="end">within noise</text>
+<text x="122" y="173" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="end">WPSD dashboard</text>
+<path d="M132,160 H666.0 A4,4 0 0 1 670.0,164 V174 A4,4 0 0 1 666.0,178 H132 Z" fill="#257de0"/>
+<text x="678.0" y="173" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#191919" text-anchor="start">32.8%</text>
+<text x="122" y="193" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="end">mmdvm-live</text>
+
+<text x="140.0" y="193" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#191919" text-anchor="start">≈0%</text>
+<line x1="132" y1="156" x2="132" y2="202" stroke="#c2c2c2" stroke-width="1"/>
+<text x="20" y="230" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Data downloaded on first load</text>
+<text x="740" y="230" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700" fill="#191919" text-anchor="end">17× less</text>
+<text x="122" y="253" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="end">WPSD dashboard</text>
+<path d="M132,240 H666.0 A4,4 0 0 1 670.0,244 V254 A4,4 0 0 1 666.0,258 H132 Z" fill="#257de0"/>
+<text x="678.0" y="253" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#191919" text-anchor="start">444 KB</text>
+<text x="122" y="273" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="end">mmdvm-live</text>
+<path d="M132,260 H159.11069279595247 A4,4 0 0 1 163.11069279595247,264 V274 A4,4 0 0 1 159.11069279595247,278 H132 Z" fill="#f47230"/>
+<text x="171.11069279595247" y="273" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#191919" text-anchor="start">26 KB</text>
+<line x1="132" y1="236" x2="132" y2="282" stroke="#c2c2c2" stroke-width="1"/>
+<text x="20" y="310" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Requests per minute from one open tab</text>
+<text x="740" y="310" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700" fill="#191919" text-anchor="end">161× less</text>
+<text x="122" y="333" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="end">WPSD dashboard</text>
+<path d="M132,320 H666.0 A4,4 0 0 1 670.0,324 V334 A4,4 0 0 1 666.0,338 H132 Z" fill="#257de0"/>
+<text x="678.0" y="333" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#191919" text-anchor="start">161</text>
+<text x="122" y="353" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="end">mmdvm-live</text>
+<path d="M132,340 H132.0 A3.341614906832298,3.341614906832298 0 0 1 135.3416149068323,343.3416149068323 V354.6583850931677 A3.341614906832298,3.341614906832298 0 0 1 132.0,358 H132 Z" fill="#f47230"/>
+<text x="143.3416149068323" y="353" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#191919" text-anchor="start">1</text>
+<line x1="132" y1="316" x2="132" y2="362" stroke="#c2c2c2" stroke-width="1"/>
+<text x="20" y="390" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Memory of the dashboard's server</text>
+<text x="740" y="390" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700" fill="#191919" text-anchor="end">6× less</text>
+<text x="122" y="413" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="end">WPSD dashboard</text>
+<path d="M132,400 H666.0 A4,4 0 0 1 670.0,404 V414 A4,4 0 0 1 666.0,418 H132 Z" fill="#257de0"/>
+<text x="678.0" y="413" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#191919" text-anchor="start">71 MB</text>
+<text x="122" y="433" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="end">mmdvm-live</text>
+<path d="M132,420 H214.31031833150382 A4,4 0 0 1 218.31031833150382,424 V434 A4,4 0 0 1 214.31031833150382,438 H132 Z" fill="#f47230"/>
+<text x="226.31031833150382" y="433" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#191919" text-anchor="start">11 MB</text>
+<line x1="132" y1="396" x2="132" y2="442" stroke="#c2c2c2" stroke-width="1"/>
+<text x="20" y="462" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">Each row has its own scale. Raspberry Pi Zero 2 W, WPSD on Raspbian 13; medians of 5 cold loads, 180 s per CPU phase.</text>
+</svg>

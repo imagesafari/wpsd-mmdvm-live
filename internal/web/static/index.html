@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hotspot</title>
+<link id="favicon" rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="offline-banner" class="banner" role="status" hidden>
+  Connection to the hotspot lost. Reconnecting… <span id="stale"></span>
+</div>
+
+<header>
+  <div class="id">
+    <h1><span id="call">—</span> <span class="h1-sub">Hotspot</span></h1>
+    <span id="freq" class="muted"></span>
+  </div>
+  <div class="right">
+    <span id="conn" class="pill off">connecting</span>
+    <a id="wpsd" href="/">WPSD admin</a>
+  </div>
+  <ul id="modes" class="modes" aria-label="Modes"></ul>
+</header>
+
+<main>
+  <section id="now" class="now st-idle" aria-label="On the air now">
+    <div class="now-head">
+      <span id="now-state" class="now-state"><span class="glyph" aria-hidden="true">●</span> <span class="label">Waiting for data</span></span>
+      <span id="now-detail" class="now-detail"></span>
+    </div>
+    <div id="now-body" class="now-body"></div>
+    <div id="now-foot" class="now-foot"></div>
+    <span id="announce" class="sr-only" aria-live="polite" aria-atomic="true"></span>
+  </section>
+
+  <section>
+    <h2>Links</h2>
+    <ul id="links" class="links"><li class="muted">none yet</li></ul>
+  </section>
+
+  <section>
+    <h2>Last heard</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr>
+          <th>Time</th><th>Mode</th><th>Callsign</th><th>Target</th><th title="RF: heard from a radio. Net: sent from the network and transmitted by the hotspot.">Src</th>
+          <th class="num">Dur</th><th class="num">Loss</th><th class="num">BER</th><th>Signal</th>
+        </tr></thead>
+        <tbody id="heard"><tr><td colspan="9" class="muted">no calls yet</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer id="sys" class="muted"></footer>
+<script src="app.js"></script>
+</body>
+</html>

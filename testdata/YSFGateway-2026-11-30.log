@@ -1,0 +1,157 @@
+M: 2026-11-30 05:11:25.798 Closing YSF network connection
+M: 2026-11-30 05:11:25.798 Opening YSF network connection
+I: 2026-11-30 05:11:25.799 Opening UDP port on 4200
+M: 2026-11-30 05:11:25.799 Resolving FCS999 address
+M: 2026-11-30 05:11:25.830 Opening FCS network connection
+I: 2026-11-30 05:11:25.830 Opening UDP port on 42001
+I: 2026-11-30 05:11:25.830 The ID of this repeater is 42662
+I: 2026-11-30 05:11:25.844 Loaded 3001 FCS room descriptions
+I: 2026-11-30 05:11:25.875 Loaded 1727 YSF reflectors
+I: 2026-11-30 05:11:25.876 Loaded YSF parrot
+I: 2026-11-30 05:11:25.876 Loaded YSF2DMR
+I: 2026-11-30 05:11:25.876 Loaded YSF2NXDN
+I: 2026-11-30 05:11:25.876 Loaded YSF2P25
+I: 2026-11-30 05:11:30.037 Opening UDP port on 6073
+M: 2026-11-30 05:11:30.040 Automatic (re-)connection to 73216 - "US-US Reddit    "
+M: 2026-11-30 05:11:30.040 Closing YSF network connection
+M: 2026-11-30 05:11:30.040 Opening YSF network connection
+I: 2026-11-30 05:11:30.040 Opening UDP port on 42000
+M: 2026-11-30 05:11:30.041 YSFGateway-20260911_WPSD is starting
+M: 2026-11-30 05:11:30.041 Built 16:11:43 Sep 11 2026 (GitID #57e5498)
+M: 2026-11-30 05:11:30.159 Linked to US-US Reddit    
+M: 2026-11-30 05:11:31.524 Link successful to MMDVM
+M: 2026-11-30 05:17:30.980 Closing YSF network connection
+M: 2026-11-30 05:17:30.980 Closing YSF network connection
+M: 2026-11-30 05:17:30.980 Closing FCS network connection
+M: 2026-11-30 05:17:56.270 Closing YSF network connection
+M: 2026-11-30 05:17:56.270 Opening YSF network connection
+I: 2026-11-30 05:17:56.270 Opening UDP port on 4200
+M: 2026-11-30 05:17:56.270 Resolving FCS999 address
+M: 2026-11-30 05:17:56.278 Opening FCS network connection
+I: 2026-11-30 05:17:56.278 Opening UDP port on 42001
+I: 2026-11-30 05:17:56.278 The ID of this repeater is 42662
+I: 2026-11-30 05:17:56.285 Loaded 3001 FCS room descriptions
+I: 2026-11-30 05:17:56.312 Loaded 1730 YSF reflectors
+I: 2026-11-30 05:17:56.312 Loaded YSF parrot
+I: 2026-11-30 05:17:56.312 Loaded YSF2DMR
+I: 2026-11-30 05:17:56.312 Loaded YSF2NXDN
+I: 2026-11-30 05:17:56.312 Loaded YSF2P25
+I: 2026-11-30 05:17:58.761 Opening UDP port on 6073
+M: 2026-11-30 05:17:58.764 Automatic (re-)connection to 73216 - "US-US Reddit    "
+M: 2026-11-30 05:17:58.764 Closing YSF network connection
+M: 2026-11-30 05:17:58.764 Opening YSF network connection
+I: 2026-11-30 05:17:58.764 Opening UDP port on 42000
+M: 2026-11-30 05:17:58.764 YSFGateway-20260911_WPSD is starting
+M: 2026-11-30 05:17:58.764 Built 16:11:43 Sep 11 2026 (GitID #57e5498)
+M: 2026-11-30 05:17:58.790 Linked to US-US Reddit    
+M: 2026-11-30 05:18:01.890 Link successful to MMDVM
+M: 2026-11-30 05:19:54.610 Closing YSF network connection
+M: 2026-11-30 05:19:54.610 Closing YSF network connection
+M: 2026-11-30 05:19:54.610 Closing FCS network connection
+M: 2026-11-30 05:21:09.792 Closing YSF network connection
+M: 2026-11-30 05:21:09.792 Opening YSF network connection
+I: 2026-11-30 05:21:09.792 Opening UDP port on 4200
+M: 2026-11-30 05:21:09.792 Resolving FCS999 address
+M: 2026-11-30 05:21:09.804 Opening FCS network connection
+I: 2026-11-30 05:21:09.804 Opening UDP port on 42001
+I: 2026-11-30 05:21:09.805 The ID of this repeater is 42662
+I: 2026-11-30 05:21:09.812 Loaded 3001 FCS room descriptions
+I: 2026-11-30 05:21:09.838 Loaded 1730 YSF reflectors
+I: 2026-11-30 05:21:09.838 Loaded YSF parrot
+I: 2026-11-30 05:21:09.838 Loaded YSF2DMR
+I: 2026-11-30 05:21:09.838 Loaded YSF2NXDN
+I: 2026-11-30 05:21:09.838 Loaded YSF2P25
+I: 2026-11-30 05:21:12.210 Opening UDP port on 6073
+M: 2026-11-30 05:21:12.212 Automatic (re-)connection to 73216 - "US-US Reddit    "
+M: 2026-11-30 05:21:12.213 Closing YSF network connection
+M: 2026-11-30 05:21:12.213 Opening YSF network connection
+I: 2026-11-30 05:21:12.213 Opening UDP port on 42000
+M: 2026-11-30 05:21:12.213 YSFGateway-20260911_WPSD is starting
+M: 2026-11-30 05:21:12.213 Built 16:11:43 Sep 11 2026 (GitID #57e5498)
+M: 2026-11-30 05:21:12.254 Linked to US-US Reddit    
+M: 2026-11-30 05:21:13.885 Link successful to MMDVM
+I: 2026-11-30 06:21:15.501 Loaded 1730 YSF reflectors
+I: 2026-11-30 06:21:15.501 Loaded YSF parrot
+I: 2026-11-30 06:21:15.501 Loaded YSF2DMR
+I: 2026-11-30 06:21:15.501 Loaded YSF2NXDN
+I: 2026-11-30 06:21:15.501 Loaded YSF2P25
+I: 2026-11-30 07:21:19.056 Loaded 1730 YSF reflectors
+I: 2026-11-30 07:21:19.056 Loaded YSF parrot
+I: 2026-11-30 07:21:19.056 Loaded YSF2DMR
+I: 2026-11-30 07:21:19.056 Loaded YSF2NXDN
+I: 2026-11-30 07:21:19.056 Loaded YSF2P25
+M: 2026-11-30 07:29:22.906 Closing YSF network connection
+M: 2026-11-30 07:29:22.906 Closing YSF network connection
+M: 2026-11-30 07:29:22.906 Closing FCS network connection
+M: 2026-11-30 07:31:31.647 Closing YSF network connection
+M: 2026-11-30 07:31:31.647 Opening YSF network connection
+I: 2026-11-30 07:31:31.648 Opening UDP port on 4200
+M: 2026-11-30 07:31:31.648 Resolving FCS999 address
+M: 2026-11-30 07:31:31.718 Opening FCS network connection
+I: 2026-11-30 07:31:31.719 Opening UDP port on 42001
+I: 2026-11-30 07:31:31.719 The ID of this repeater is 42662
+I: 2026-11-30 07:31:31.744 Loaded 3001 FCS room descriptions
+I: 2026-11-30 07:31:31.778 Loaded 1730 YSF reflectors
+I: 2026-11-30 07:31:31.778 Loaded YSF parrot
+I: 2026-11-30 07:31:31.778 Loaded YSF2DMR
+I: 2026-11-30 07:31:31.778 Loaded YSF2NXDN
+I: 2026-11-30 07:31:31.778 Loaded YSF2P25
+I: 2026-11-30 07:31:36.759 Opening UDP port on 6073
+M: 2026-11-30 07:31:36.762 Automatic (re-)connection to 73216 - "US-US Reddit    "
+M: 2026-11-30 07:31:36.762 Closing YSF network connection
+M: 2026-11-30 07:31:36.762 Opening YSF network connection
+I: 2026-11-30 07:31:36.762 Opening UDP port on 42000
+M: 2026-11-30 07:31:36.763 YSFGateway-20260911_WPSD is starting
+M: 2026-11-30 07:31:36.763 Built 16:11:43 Sep 11 2026 (GitID #57e5498)
+M: 2026-11-30 07:31:36.845 Linked to US-US Reddit    
+M: 2026-11-30 07:31:37.363 Link successful to MMDVM
+I: 2026-11-30 08:31:40.437 Loaded 1730 YSF reflectors
+I: 2026-11-30 08:31:40.437 Loaded YSF parrot
+I: 2026-11-30 08:31:40.437 Loaded YSF2DMR
+I: 2026-11-30 08:31:40.437 Loaded YSF2NXDN
+I: 2026-11-30 08:31:40.437 Loaded YSF2P25
+I: 2026-11-30 09:31:43.988 Loaded 1730 YSF reflectors
+I: 2026-11-30 09:31:43.988 Loaded YSF parrot
+I: 2026-11-30 09:31:43.988 Loaded YSF2DMR
+I: 2026-11-30 09:31:43.988 Loaded YSF2NXDN
+I: 2026-11-30 09:31:43.988 Loaded YSF2P25
+I: 2026-11-30 10:31:47.471 Loaded 1730 YSF reflectors
+I: 2026-11-30 10:31:47.471 Loaded YSF parrot
+I: 2026-11-30 10:31:47.471 Loaded YSF2DMR
+I: 2026-11-30 10:31:47.471 Loaded YSF2NXDN
+I: 2026-11-30 10:31:47.471 Loaded YSF2P25
+I: 2026-11-30 11:31:51.051 Loaded 1730 YSF reflectors
+I: 2026-11-30 11:31:51.051 Loaded YSF parrot
+I: 2026-11-30 11:31:51.051 Loaded YSF2DMR
+I: 2026-11-30 11:31:51.051 Loaded YSF2NXDN
+I: 2026-11-30 11:31:51.051 Loaded YSF2P25
+I: 2026-11-30 12:31:54.462 Loaded 1730 YSF reflectors
+I: 2026-11-30 12:31:54.462 Loaded YSF parrot
+I: 2026-11-30 12:31:54.462 Loaded YSF2DMR
+I: 2026-11-30 12:31:54.462 Loaded YSF2NXDN
+I: 2026-11-30 12:31:54.462 Loaded YSF2P25
+I: 2026-11-30 13:31:57.916 Loaded 1730 YSF reflectors
+I: 2026-11-30 13:31:57.916 Loaded YSF parrot
+I: 2026-11-30 13:31:57.916 Loaded YSF2DMR
+I: 2026-11-30 13:31:57.916 Loaded YSF2NXDN
+I: 2026-11-30 13:31:57.916 Loaded YSF2P25
+I: 2026-11-30 14:32:01.453 Loaded 1730 YSF reflectors
+I: 2026-11-30 14:32:01.453 Loaded YSF parrot
+I: 2026-11-30 14:32:01.453 Loaded YSF2DMR
+I: 2026-11-30 14:32:01.453 Loaded YSF2NXDN
+I: 2026-11-30 14:32:01.453 Loaded YSF2P25
+I: 2026-11-30 15:32:04.988 Loaded 1730 YSF reflectors
+I: 2026-11-30 15:32:04.988 Loaded YSF parrot
+I: 2026-11-30 15:32:04.988 Loaded YSF2DMR
+I: 2026-11-30 15:32:04.988 Loaded YSF2NXDN
+I: 2026-11-30 15:32:04.988 Loaded YSF2P25
+I: 2026-11-30 16:32:08.438 Loaded 1730 YSF reflectors
+I: 2026-11-30 16:32:08.439 Loaded YSF parrot
+I: 2026-11-30 16:32:08.439 Loaded YSF2DMR
+I: 2026-11-30 16:32:08.439 Loaded YSF2NXDN
+I: 2026-11-30 16:32:08.439 Loaded YSF2P25
+I: 2026-11-30 17:32:11.949 Loaded 1730 YSF reflectors
+I: 2026-11-30 17:32:11.949 Loaded YSF parrot
+I: 2026-11-30 17:32:11.949 Loaded YSF2DMR
+I: 2026-11-30 17:32:11.949 Loaded YSF2NXDN
+I: 2026-11-30 17:32:11.949 Loaded YSF2P25
